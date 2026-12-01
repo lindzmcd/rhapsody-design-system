@@ -140,7 +140,9 @@ photography, product/interface imagery, diagrams, data viz, or the abstract devi
 **Photography & portraits.** Bright, natural-lit, tech-forward, faces-forward, inclusive. Avoid
 tech-noir, blur, harsh flare, backs-to-camera, staged/stiff poses. Portrait treatments: Rhapsody Blue ring
 (single blue line, no navy band; 2–3px small, 4–6px feature) by default, arc accent, rounded-rectangle card,
-editorial split. The navy-and-blue ring is the website hero badge only.
+editorial split. The navy-and-blue ring is the website hero badge only. Photo library: about 100 single-person
+photos (3:2 and 1:1) plus about 50 group photos (3:2) for teams and collaboration; real interaction, not posed
+groups; mix shoots on a page; never crop through a face; stock models are never named.
 
 ## Patterns
 

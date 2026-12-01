@@ -357,3 +357,13 @@ then the index `project/design-system.json` last):
   blue-white monogram moved to brand/_Retired - do not use/ (and in the external package). Flag: the
   HCITT display ads (deliverables/hcitt-display-ads) use the blue-white logo. Guide v52; design system
   v82 + index.
+
+## 2026-12-01 — group photos
+
+- The SharePoint Stock Library (Graphic Design > _Asset Library > Photography > Stock Library > 3x2) gained 51
+  multi-person iStock photos; the public Brand Package FY27 > Photo Library does not have them yet. All 51
+  resized to 1200x800 into assets/photos/3x2/ and listed in assets/photos/group-photos.txt (1x1 versions exist
+  in the Square folder, not pulled). Photography card: count to ~150, new Group photos subsection with 12
+  featured (8 candid collaboration, 4 one-person-in-focus) and when-to-use rules; skill SKILL.md photo rule,
+  references/components.md, assets/photos/README.md and a December Corrections entry updated. Design system
+  got only the 12 featured photos (file count ~1,040). Guide v54; design system v87.

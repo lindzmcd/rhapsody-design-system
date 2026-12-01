@@ -382,9 +382,13 @@ Aurora rules:
   4–6px at feature scale. Always Rhapsody Blue; never purple, orange, white, or a second ring. The bold
   navy-and-blue ring is the website **hero badge** only, never an everyday headshot. Also **arc accent**,
   **rounded-rectangle card**, **editorial split**. The legacy thick single-color rings are retired.
-- **Photo library first**: about 100 approved single-person photos (SharePoint: Brand Package FY27 > Photo Library;
-  web copies in the repo at `assets/photos/3x2/` (cards, articles, slides, web photo slots) and `assets/photos/1x1/` (portraits,
-  avatars, speaker graphics, the Rhapsody Blue ring)).
+- **Photo library first**: about 150 approved photos, about 100 of one person (SharePoint: Brand Package FY27 > Photo Library)
+  and about 50 group photos of colleagues working together (SharePoint: Graphic Design > _Asset Library > Photography >
+  Stock Library > 3x2; listed in the repo at `assets/photos/group-photos.txt`); web copies in the repo at `assets/photos/3x2/` (cards,
+  articles, slides, web photo slots) and `assets/photos/1x1/` (portraits, avatars, speaker graphics, the Rhapsody Blue ring).
+  **Group photos** for teams, partnership, about/careers/events, partner and services content, section openers; a
+  single-person photo when the content speaks to one reader or role. Pick real interaction, not a group posing for the
+  camera; vary shoots on one page; keep type off faces (solid panel beside the photo, or the scrim over empty area only).
   Use the crop that matches the slot; no re-cropping through faces, flips, filters, or tints. **They are
   stock models: never present them as named customers, employees, speakers, or quote sources.**
 - **LinkedIn employee banners**: four approved cover images (`assets/banners/`; SharePoint Brand
