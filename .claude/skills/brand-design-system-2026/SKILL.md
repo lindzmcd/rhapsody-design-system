@@ -416,7 +416,7 @@ Stats · Tables · Dot accents
 **Iconography** — Icon library
 **Imagery** — Illustration · Photography & portraits
 **Patterns** — Hero · Email template · Email signature · Social posts · Product launch announcement ·
-Name lockup · **Display ads (blue-first)** · **PowerPoint deck template (the reference for slides; work in progress)** ·
+Name lockup · **Display ads (blue-first)** · **PowerPoint deck template (final; start every deck from it)** ·
 **Technical documents (white papers, release notes, security advisories; Word .dotx templates)**
 **Reference** — Quick corrections log
 
@@ -500,17 +500,18 @@ Notable patterns:
   (https://express.adobe.com/id/urn:aaid:sc:US:8454d147-db37-4f31-bfda-0847c811770a): event on Rhapsody Blue with a navy logo panel, event on
   Aurora Glow, or content with a device mockup. One banner, below the text signature, linked, with
   alt text naming the destination; remove it when the campaign ends.
-- **PowerPoint and slides**: the reference for every Rhapsody slide and deck, in PowerPoint or in
-  Claude, is the 2026 PowerPoint template (November 2026, a work in progress but in use now):
-  SharePoint > Marketing > Private > Graphic Design > Projects > 2026 > 2026 Rebrand > PPT Template >
-  *Rhapsody PowerPoint Template - 2026 KASS* (https://rhapsodyhealth.sharepoint.com/:p:/r/Shared%20Documents/Marketing/Private/Graphic%20Design/Projects/2026/2026%20Rebrand/PPT%20Template/Rhapsody%20PowerPoint%20Template%20-%202026%20KASS%20.pptx?d=w997112cd3f564c969bec4b6f4af82261&csf=1&web=1&e=yTQhhs). Match its layouts (cover, title and section,
-  agenda with up to seven numbered topics, two-, three- and four-column content, stats, speaker,
-  quote), type and footer ("© 2026 Rhapsody. All rights reserved." plus the slide number on every
-  slide after the cover). **Two parts are being replaced:** the template's dots are the old version,
-  so use fluid dot masters from the Graphic Devices library; its icons are placeholders, so use the
-  FY27 icon library. Never copy the template's dots or icons into new work. The earlier 65-slide
-  master (`downloads/…2026.pptx`, November 3) is retired. For deck-editing mechanics also load the
-  `pptx` skill; for slide copy and the Axon™ rules, load `rhapsody-brand`.
+- **PowerPoint and slides**: start every Rhapsody deck from the final **Rhapsody PowerPoint Template
+  Master** (SharePoint > Marketing > Private > Graphic Design > Templates > PowerPoint Template:
+  https://rhapsodyhealth.sharepoint.com/:f:/r/Shared%20Documents/Marketing/Private/Graphic%20Design/Templates/PowerPoint%20Template?d=wae4edffb1001440394827a908d3f5c1b&csf=1&web=1&e=bnRZTm). The `.potx` opens a new deck; the `.pptx` holds the sample slides. It is also the reference for
+  every slide designed in Claude: match its layouts (cover; title and section; agenda with up to seven
+  numbered topics; two-, three- and four-column content; four numbered titles; four-, six- and nine-card
+  grids; stats in fours, a grid of eight, or with bullets; a labeled diagram with legend; a priority
+  table; a quarterly roadmap; speaker; quote), type, artwork and footer ("© 2026 Rhapsody. All rights
+  reserved." plus the slide number on every slide after the cover). Its fluid dots and FY27 icons are
+  final: use them as placed, swapping icons only for other FY27 library icons. Replace sample stats with
+  current approved figures (33 countries, never "31+"). It replaces the work-in-progress "2026 KASS"
+  template and the earlier 65-slide master. For deck-editing mechanics also load the `pptx` skill; for
+  slide copy and the Axon™ rules, load `rhapsody-brand`.
 
 ---
 

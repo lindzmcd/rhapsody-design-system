@@ -170,16 +170,17 @@ prominent**, **very few large words** (billboard style), **one clear action**. C
 Canvas template: `templates/display-ads/DisplayAds.dc.html`. This pattern is intentionally louder and
 simpler than the rest of the system — resist adding detail.
 
-**PowerPoint deck template.** The reference for every Rhapsody slide and deck, in PowerPoint or in
-Claude: the 2026 PowerPoint template (November 2026, work in progress, in use now) at SharePoint >
-Marketing > Private > Graphic Design > Projects > 2026 > 2026 Rebrand > PPT Template (https://rhapsodyhealth.sharepoint.com/:p:/r/Shared%20Documents/Marketing/Private/Graphic%20Design/Projects/2026/2026%20Rebrand/PPT%20Template/Rhapsody%20PowerPoint%20Template%20-%202026%20KASS%20.pptx?d=w997112cd3f564c969bec4b6f4af82261&csf=1&web=1&e=yTQhhs).
-Layouts: cover (headline, deck name, mono "PREPARED BY … · DATE" eyebrow, cover image), title and
-section, agenda (AGENDA eyebrow, "What we'll cover," topics 01–07), two-, three- and four-column
-content (small title plus three points), four numbered titles, stats (25k+ provider connections
-worldwide, 100% healthcare focused, >7,000 customers through OEM partners, 24/7 global support),
-speaker, quote. Footer on every slide after the cover: "© 2026 Rhapsody. All rights reserved." and
-the slide number. Replace the template's old dots with fluid dot masters and its placeholder icons
-with FY27 library icons; never copy them. The earlier 65-slide master is retired. For deck-editing
+**PowerPoint deck template.** Final (December 2026): Rhapsody PowerPoint Template Master, .potx to start
+a deck and .pptx with sample slides, at SharePoint > Marketing > Private > Graphic Design > Templates >
+PowerPoint Template (https://rhapsodyhealth.sharepoint.com/:f:/r/Shared%20Documents/Marketing/Private/Graphic%20Design/Templates/PowerPoint%20Template?d=wae4edffb1001440394827a908d3f5c1b&csf=1&web=1&e=bnRZTm). Start every deck from it; it is also the reference for slides designed in
+Claude. Layouts: cover (headline, deck name, mono "PREPARED BY … · DATE" eyebrow), title and section,
+agenda (AGENDA eyebrow, "What we'll cover," topics 01–07), two-, three- and four-column content (small
+title plus three points), four numbered titles, four-column text, four-, six- and nine-card grids, stats
+(four with labels, a grid of eight, or with bullets), labeled diagram with legend, priority table
+(Priority / Description / Example), quarterly roadmap (Q1 2027–2H 2028), speaker, quote. Footer on every
+slide after the cover: "© 2026 Rhapsody. All rights reserved." and the slide number. Its fluid dots and
+FY27 icons are final. Replace sample stats with approved figures (33 countries, not 31+). Replaces the
+work-in-progress KASS template and the earlier 65-slide master. For deck-editing
 mechanics load the `pptx` skill; for slide copy and Rhapsody Axon™ naming load `rhapsody-brand`.
 
 **Ebooks.** 816×1056 letter pages; padding 56/60/72; header stack (44×3 blue rule, Plex Mono

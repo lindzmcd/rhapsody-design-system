@@ -367,3 +367,13 @@ then the index `project/design-system.json` last):
   featured (8 candid collaboration, 4 one-person-in-focus) and when-to-use rules; skill SKILL.md photo rule,
   references/components.md, assets/photos/README.md and a December Corrections entry updated. Design system
   got only the 12 featured photos (file count ~1,040). Guide v54; design system v87.
+
+## 2026-12-01 — PowerPoint template final
+
+- Final template: SharePoint Marketing > Private > Graphic Design > Templates > PowerPoint Template, two files,
+  Rhapsody PowerPoint Template Master .potx and .pptx (~10 MB each). Read via the M365 connector as text only;
+  slide visuals not seen, and the binaries can't be pulled, so none are in the repo or skill. Card rewritten
+  (files table, final dots/icons, new layouts: card grids, eight-stat grid, labeled diagram, priority table,
+  quarterly roadmap, four-column text); skill rule, components reference, DS README and a December
+  Corrections entry updated; build_guide SP_MAP gains "PowerPoint Template folder". Flag: the template's
+  eight-stat slide says "31+" countries; the verified figure is 33. Guide v55; design system v89.
