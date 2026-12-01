@@ -377,3 +377,8 @@ then the index `project/design-system.json` last):
   quarterly roadmap, four-column text); skill rule, components reference, DS README and a December
   Corrections entry updated; build_guide SP_MAP gains "PowerPoint Template folder". Flag: the template's
   eight-stat slide says "31+" countries; the verified figure is 33. Guide v55; design system v89.
+- Follow-up: user sent the template as PDF (48 slides). Verified fluid dots, FY27 icons, all-white logo on
+  navy, and the eight-stat slide now reads 33 countries / >1.9K customers. Added assets/figures/
+  ppt-template-slides.jpg (12 slides) to the card; corrected the layout list from the visuals (photo title
+  slides and dividers, pyramid/hub/process/cycle/quadrant diagrams, comparison grid; the "card grids" read
+  from text were the diagrams). Guide v56; design system v91.

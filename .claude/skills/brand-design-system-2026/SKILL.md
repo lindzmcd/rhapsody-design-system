@@ -504,12 +504,14 @@ Notable patterns:
   Master** (SharePoint > Marketing > Private > Graphic Design > Templates > PowerPoint Template:
   https://rhapsodyhealth.sharepoint.com/:f:/r/Shared%20Documents/Marketing/Private/Graphic%20Design/Templates/PowerPoint%20Template?d=wae4edffb1001440394827a908d3f5c1b&csf=1&web=1&e=bnRZTm). The `.potx` opens a new deck; the `.pptx` holds the sample slides. It is also the reference for
   every slide designed in Claude: match its layouts (cover; title and section; agenda with up to seven
-  numbered topics; two-, three- and four-column content; four numbered titles; four-, six- and nine-card
-  grids; stats in fours, a grid of eight, or with bullets; a labeled diagram with legend; a priority
-  table; a quarterly roadmap; speaker; quote), type, artwork and footer ("© 2026 Rhapsody. All rights
+  numbered topics; photo title slides and circular-photo dividers; two-, three- and four-column content;
+  four numbered titles with icons; stats (a grid of eight, across a photo, or with bullets); diagrams
+  (pyramid, hub, process flow, cycle, quadrant); a comparison grid and a priority table; a quarterly
+  roadmap; speaker; quote), type, artwork and footer ("© 2026 Rhapsody. All rights
   reserved." plus the slide number on every slide after the cover). Its fluid dots and FY27 icons are
   final: use them as placed, swapping icons only for other FY27 library icons. Replace sample stats with
-  current approved figures (33 countries, never "31+"). It replaces the work-in-progress "2026 KASS"
+  the approved figures as of December 2026 (33 countries, >1.9K customers, 40+ years, 17 years
+  Best in KLAS; check with marketing before changing a number). It replaces the work-in-progress "2026 KASS"
   template and the earlier 65-slide master. For deck-editing mechanics also load the `pptx` skill; for
   slide copy and the Axon™ rules, load `rhapsody-brand`.
 

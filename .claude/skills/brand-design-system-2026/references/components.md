@@ -175,11 +175,12 @@ a deck and .pptx with sample slides, at SharePoint > Marketing > Private > Graph
 PowerPoint Template (https://rhapsodyhealth.sharepoint.com/:f:/r/Shared%20Documents/Marketing/Private/Graphic%20Design/Templates/PowerPoint%20Template?d=wae4edffb1001440394827a908d3f5c1b&csf=1&web=1&e=bnRZTm). Start every deck from it; it is also the reference for slides designed in
 Claude. Layouts: cover (headline, deck name, mono "PREPARED BY … · DATE" eyebrow), title and section,
 agenda (AGENDA eyebrow, "What we'll cover," topics 01–07), two-, three- and four-column content (small
-title plus three points), four numbered titles, four-column text, four-, six- and nine-card grids, stats
-(four with labels, a grid of eight, or with bullets), labeled diagram with legend, priority table
-(Priority / Description / Example), quarterly roadmap (Q1 2027–2H 2028), speaker, quote. Footer on every
+title plus three points), four numbered titles with icons, four-column text, photo title slides and
+circular-photo dividers, stats (eight-stat grid: 33 countries, 40+ years, >1.9K customers, 17 years Best in
+KLAS, 24/7, 25k+, 100%, >7K OEM; across a photo; with bullets), diagrams (pyramid, hub, process, cycle,
+quadrant), comparison grid, priority table (Priority / Description / Example), quarterly roadmap (Q1 2027–2H 2028), speaker, quote. Footer on every
 slide after the cover: "© 2026 Rhapsody. All rights reserved." and the slide number. Its fluid dots and
-FY27 icons are final. Replace sample stats with approved figures (33 countries, not 31+). Replaces the
+FY27 icons are final. Sample stats are the approved figures as of December 2026. Replaces the
 work-in-progress KASS template and the earlier 65-slide master. For deck-editing
 mechanics load the `pptx` skill; for slide copy and Rhapsody Axon™ naming load `rhapsody-brand`.
 
