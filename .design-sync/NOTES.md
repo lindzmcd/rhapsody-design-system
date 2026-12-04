@@ -393,3 +393,18 @@ then the index `project/design-system.json` last):
   left at 24px (user's note said 22x22 "unchanged"; the card and tokens.css say 24). Confirmed icon links
   all point to the public Brand Package FY27 > Icon Library. Guide v57; design system v95.
   Scratchpad was cleared (tools/build_ds_full.py lost); DS edits made on read copies of the remote files.
+
+## 2026-12-04 — icon library finalized (331)
+
+- User: match the guideline to the public Icon Library, which is final and the standard set. Library now 331
+  icons (catalog regenerated Dec 4): the 271 existing files are byte-identical; 60 new UI- icons. The M365
+  connector won't return .svg, so the 60 blue SVGs were decoded from base64 data URIs in the library's
+  Rhapsody-Icon-Library-Style-Sheet.html (all 60 match listing sizes exactly). White twins made by colour
+  swap (#1a81f4 and #0883f2 -> #fff); 57/60 match library sizes, UI-Briefcase/Flag-milestone/Lock differ
+  only in style-block formatting. Seven UI icons use #0883f2 instead of #1a81f4 (left as delivered).
+- Measured the library tile PNGs (184px): light #E9EDF2, dark white 10%, corner radius ~1/4, glyph box 24/44
+  centred -> existing tile recipe confirmed (the "22x22" in the earlier note was wrong; the style sheet's
+  #E9EEF4 is catalogue chrome only). Stroke by set: UI icons 1.3px (40 of 60; range 0.7-2), brand icons
+  mostly 0.6-0.9px. Icons card rewritten (four treatments B_/white/W_/D_, UI icons section with 24 shown,
+  stroke by set, ready-made tiles), corrections entry replaced, skill/components.md/icons README updated.
+  Guide v58; design system v97 (120 new SVGs).

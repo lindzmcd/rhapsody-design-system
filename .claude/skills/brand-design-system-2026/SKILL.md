@@ -350,16 +350,22 @@ Aurora rules:
 
 ## 6. Iconography
 
-- **Use the official FY27 icon library only** (271 outline icons): SharePoint, Marketing > Public >
+- **Use the official Rhapsody icon library only** (331 outline icons, finalized: 271 brand icons for
+  features, benefits and diagrams; 60 UI icons, `UI-` files, for interface controls and actions): SharePoint, Marketing > Public >
   _Rhapsody Brand Materials > Brand Package FY27 > Icon Library, open to everyone at Rhapsody. Never
   draw, redraw, or edit an icon, and never use another set (Lucide, Feather, Material, emoji). If
   nothing fits, use the closest library icon and ask the brand team for a new one.
 - **Two versions** (SVG): Color (blue), the bare glyph for light grounds and the light tile; Color (White),
   for navy or blue grounds and the dark tile.
-- **Stroke**: 1.3px at the 24×24 viewBox, round caps and joins (reduced from 1.7px, December 2026, to
-  match the adopted UI icon set). 1.3px is the nominal spec: library files are used as is (some vary
-  about 0.7–2px from export scaling), never thickened or thinned; scale the whole icon, never the stroke
-  alone. Anything you must draw as a UI glyph in code (a functional mark excepted) uses stroke-width 1.3.
+- **Stroke** (24×24 viewBox, round caps and joins, set in each file): UI icons 1.3px (reduced from 1.7px,
+  December 2026, to match the adopted UI icon set; a few run 0.7–2px as delivered); brand icons lighter,
+  mostly 0.6–0.9px. Use files as they are, never thickened or thinned; scale the whole icon, never the
+  stroke alone. Prefer a library UI icon over drawing one; anything you must draw in code as a UI glyph
+  (functional marks excepted) uses stroke-width 1.3.
+- **UI icons** (`B_UI-<name>.svg` / `UI-<name>.svg`): bare, beside a label or as the control, 16–24px,
+  Rhapsody Blue on light or white on dark; in a tile only when standing in for a feature icon.
+- **Ready-made tiles** in the library: `W_<name>` (light) and `D_<name>` (dark), SVG for all 331, PNG for
+  the 271 brand icons; in HTML build tiles with the `.icon-tile` classes.
 - Feature and benefit icons sit in a library tile: 44×44, 11px corners, 24px glyph centered; light tile
   `#E9EDF2` (`--tile`) with a `#1A81F4` glyph, dark tile white at 10% with a `#B4D8FF` glyph.
 - **Build tiles, don't download them**: 44×44, 11px corners, 24px glyph centered (10px each side); light =
@@ -531,7 +537,7 @@ Fold these in — they supersede earlier drafts and the older `rhapsody-brand` P
 - **"Text on teal" removed** — omit it.
 - **Scattered dot field retired** → the **Fluid dot pattern** (half-tone grid, dense-to-sparse). Multicolor dots are approved.
 - **Light device** is Aurora only — one glow, soft to flowing, movement allowed (Burst, Plexus, and the separate Aurora ribbon retired Oct 2026; Pulse earlier).
-- **Icons** → the official FY27 icon library only (four versions, 1.3px nominal stroke, down from 1.7px); the hand-drawn reference set is retired.
+- **Icons** → the official FY27 icon library only (331 icons incl. 60 UI icons; UI stroke 1.3px, down from 1.7px); the hand-drawn reference set is retired.
 - **Portraits** → Rhapsody Blue ring (default) / arc / card / editorial split; navy-and-blue ring is hero-badge only; legacy thick single-color rings retired.
 - **Illustration** legacy styles retired.
 - New sections added: **Brand Expression** and **Illustration**.
