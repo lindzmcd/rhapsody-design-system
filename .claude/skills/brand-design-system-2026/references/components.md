@@ -127,7 +127,7 @@ companion colors are fixed by the background; the anchor is never the background
 ## Iconography
 
 **Icon library.** Use the official FY27 icon library only (SharePoint: Brand Package FY27 > Icon
-Library; 271 outline icons). Two SVG versions: Color (blue) and Color (White). 24px grid, stroke set per icon (mostly 0.85–0.9, down from 1.7), never edited.
+Library; 271 outline icons). Two SVG versions: Color (blue) and Color (White). 24×24 viewBox, 1.3px nominal stroke with round caps and joins (down from 1.7px, Dec 2026); files used as is (some vary about 0.7–2px), never edited.
 Feature icons in a tile built to the recipe (44px, 11px corners, 24px glyph; `.icon-tile` classes). SVGs: `assets/icons/svg/{blue,white}/`. Functional check/cross at weight 3.
 Never draw icons or use another set. Two-color icons, icon-on-circle art, and the hand-drawn reference
 set are retired.

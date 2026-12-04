@@ -356,8 +356,10 @@ Aurora rules:
   nothing fits, use the closest library icon and ask the brand team for a new one.
 - **Two versions** (SVG): Color (blue), the bare glyph for light grounds and the light tile; Color (White),
   for navy or blue grounds and the dark tile.
-- **Stroke**: glyphs on a 24×24 grid with the stroke set per icon, mostly 0.85–0.9 (down from 1.7),
-  round caps and joins. Keep it as drawn; scale the whole icon, never the stroke alone.
+- **Stroke**: 1.3px at the 24×24 viewBox, round caps and joins (reduced from 1.7px, December 2026, to
+  match the adopted UI icon set). 1.3px is the nominal spec: library files are used as is (some vary
+  about 0.7–2px from export scaling), never thickened or thinned; scale the whole icon, never the stroke
+  alone. Anything you must draw as a UI glyph in code (a functional mark excepted) uses stroke-width 1.3.
 - Feature and benefit icons sit in a library tile: 44×44, 11px corners, 24px glyph centered; light tile
   `#E9EDF2` (`--tile`) with a `#1A81F4` glyph, dark tile white at 10% with a `#B4D8FF` glyph.
 - **Build tiles, don't download them**: 44×44, 11px corners, 24px glyph centered (10px each side); light =
@@ -529,7 +531,7 @@ Fold these in — they supersede earlier drafts and the older `rhapsody-brand` P
 - **"Text on teal" removed** — omit it.
 - **Scattered dot field retired** → the **Fluid dot pattern** (half-tone grid, dense-to-sparse). Multicolor dots are approved.
 - **Light device** is Aurora only — one glow, soft to flowing, movement allowed (Burst, Plexus, and the separate Aurora ribbon retired Oct 2026; Pulse earlier).
-- **Icons** → the official FY27 icon library only (four versions, lighter stroke than the old 1.7); the hand-drawn reference set is retired.
+- **Icons** → the official FY27 icon library only (four versions, 1.3px nominal stroke, down from 1.7px); the hand-drawn reference set is retired.
 - **Portraits** → Rhapsody Blue ring (default) / arc / card / editorial split; navy-and-blue ring is hero-badge only; legacy thick single-color rings retired.
 - **Illustration** legacy styles retired.
 - New sections added: **Brand Expression** and **Illustration**.

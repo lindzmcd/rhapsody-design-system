@@ -382,3 +382,14 @@ then the index `project/design-system.json` last):
   ppt-template-slides.jpg (12 slides) to the card; corrected the layout list from the visuals (photo title
   slides and dividers, pyramid/hub/process/cycle/quadrant diagrams, comparison grid; the "card grids" read
   from text were the diagrams). Guide v56; design system v91.
+
+## 2026-12-04 — icon stroke 1.3px
+
+- User spec: UI icon stroke 1.7px -> 1.3px at the 24x24 viewBox (adopted interface icon set), round caps/joins
+  unchanged; 1.3px is nominal and delivered files are left as is. Icons card (user's li verbatim plus a
+  nominal-spec note), skill SKILL.md and components.md, December Corrections entry, DS README and
+  assets/icons/README; business-card tap glyph 1.7 -> 1.3 (the only hand-drawn 1.7 glyph). Measured our
+  assets/icons/svg/blue copies: 0.4-1.4px, mostly 0.6-0.9 (spec text says files vary ~0.7-2px). Tile glyph
+  left at 24px (user's note said 22x22 "unchanged"; the card and tokens.css say 24). Confirmed icon links
+  all point to the public Brand Package FY27 > Icon Library. Guide v57; design system v95.
+  Scratchpad was cleared (tools/build_ds_full.py lost); DS edits made on read copies of the remote files.

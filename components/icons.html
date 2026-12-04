@@ -5,6 +5,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../tokens.css">
+<style>.note{color:var(--dgray);}</style>
 </head><body>
 <div class="wrap">
 <h2>Icon library</h2>
@@ -52,7 +53,8 @@
 <h3>How the icons are drawn</h3>
 <ul>
   <li><strong>Outline only:</strong> one light, even stroke with rounded caps and joins. No fills, solid glyphs, or duotone.</li>
-  <li><strong>A lighter stroke than before.</strong> Glyphs are drawn on a 24&times;24 grid, and the FY27 library thinned the stroke from the earlier 1.7 to mostly 0.85&ndash;0.9, so icons stay crisp, not clunky. Each icon&rsquo;s stroke is set in its file: never thicken, thin, or outline it, and scale the whole icon, never the stroke on its own.</li>
+  <li><strong>Icon stroke weight:</strong> 1.3px (24&times;24 viewBox), round caps &amp; joins <span class="note">&mdash; reduced from 1.7px, Dec 2026, to match the adopted UI icon set</span></li>
+  <li><strong>1.3px is the nominal spec.</strong> The delivered files are used as is, and some vary between about 0.7 and 2px, an artifact of how they were exported. Don&rsquo;t thicken, thin, or outline a library icon to correct this, and scale the whole icon, never the stroke on its own. If strict consistency is needed later, the brand team will normalize the files to a uniform 1.3px.</li>
   <li><strong>Blue family only:</strong> Rhapsody Blue <code>#1A81F4</code> on light grounds, light blue <code>#B4D8FF</code> in dark tiles, white on navy or Rhapsody Blue. Never teal, purple, or orange.</li>
 </ul>
 
@@ -107,6 +109,6 @@
     <li>Recolor outside the blue family, stretch, or add shadows or gradients.</li>
   </ul></div></div>
 </div>
-<p class="caption">Retired: the earlier hand-drawn reference set (1.7 stroke) and the legacy two-color icons.</p>
+<p class="caption">Retired: the earlier hand-drawn reference set (1.7px stroke) and the legacy two-color icons.</p>
 </div>
 </body></html>

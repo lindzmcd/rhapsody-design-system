@@ -1807,7 +1807,7 @@ body{background:#eef2f6;margin:0;color:var(--navy);font-family:'Poppins',Arial,s
 </div>
 
 </section><section class="ds-section" id="icon-library" data-group="5 · Iconography">
-
+<style>#icon-library .note{color:var(--dgray);}</style>
 <div class="wrap">
 <h2>Icon library</h2>
 <p>Rhapsody has one official icon set: the <strong>FY27 icon library</strong>, 271 outline icons drawn for the brand, in the Brand Package FY27 folder on SharePoint, open to everyone at Rhapsody: Rhapsody icon library (available on request from Rhapsody). Use these icons, as supplied, for every feature, benefit, and diagram icon. The SVGs are also in this design system under <code>assets/icons/svg/</code>.</p>
@@ -1854,7 +1854,8 @@ body{background:#eef2f6;margin:0;color:var(--navy);font-family:'Poppins',Arial,s
 <h3>How the icons are drawn</h3>
 <ul>
   <li><strong>Outline only:</strong> one light, even stroke with rounded caps and joins. No fills, solid glyphs, or duotone.</li>
-  <li><strong>A lighter stroke than before.</strong> Glyphs are drawn on a 24&times;24 grid, and the FY27 library thinned the stroke from the earlier 1.7 to mostly 0.85&ndash;0.9, so icons stay crisp, not clunky. Each icon&rsquo;s stroke is set in its file: never thicken, thin, or outline it, and scale the whole icon, never the stroke on its own.</li>
+  <li><strong>Icon stroke weight:</strong> 1.3px (24&times;24 viewBox), round caps &amp; joins <span class="note">&mdash; reduced from 1.7px, Dec 2026, to match the adopted UI icon set</span></li>
+  <li><strong>1.3px is the nominal spec.</strong> The delivered files are used as is, and some vary between about 0.7 and 2px, an artifact of how they were exported. Don&rsquo;t thicken, thin, or outline a library icon to correct this, and scale the whole icon, never the stroke on its own. If strict consistency is needed later, the brand team will normalize the files to a uniform 1.3px.</li>
   <li><strong>Blue family only:</strong> Rhapsody Blue <code>#1A81F4</code> on light grounds, light blue <code>#B4D8FF</code> in dark tiles, white on navy or Rhapsody Blue. Never teal, purple, or orange.</li>
 </ul>
 
@@ -1909,7 +1910,7 @@ body{background:#eef2f6;margin:0;color:var(--navy);font-family:'Poppins',Arial,s
     <li>Recolor outside the blue family, stretch, or add shadows or gradients.</li>
   </ul></div></div>
 </div>
-<p class="caption">Retired: the earlier hand-drawn reference set (1.7 stroke) and the legacy two-color icons.</p>
+<p class="caption">Retired: the earlier hand-drawn reference set (1.7px stroke) and the legacy two-color icons.</p>
 </div>
 
 </section><section class="ds-section" id="illustration" data-group="6 · Imagery">
@@ -2712,6 +2713,7 @@ body{background:#eef2f6;margin:0;color:var(--navy);font-family:'Poppins',Arial,s
 <div class="corrections">
   <h3>December 2026</h3>
   <ul>
+    <li><strong>Icon stroke weight:</strong> 1.3px at the 24&times;24 viewBox, reduced from 1.7px to match the adopted interface icon set in the asset library. Round caps and joins, the tile recipe, and Rhapsody Blue (#1A81F4) on light grounds are unchanged. 1.3px is the nominal spec; the delivered files are used as is, and some vary between about 0.7 and 2px.</li>
     <li><strong>PowerPoint template final:</strong> the Rhapsody PowerPoint Template Master (.potx and .pptx, in Templates &gt; PowerPoint Template on SharePoint) replaces the work-in-progress KASS template. Start every deck from it. Its fluid dots and FY27 icons are final, and it adds photo title slides and dividers, an eight-stat grid (33 countries), diagrams, tables, and a quarterly roadmap.</li>
     <li><strong>Group photos:</strong> about 50 photos of colleagues working together added to the photo library (Stock Library &gt; 3x2 on SharePoint) and to Photography, with guidance on when to use a group photo instead of a single-person photo.</li>
   </ul>
