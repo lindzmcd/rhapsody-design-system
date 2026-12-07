@@ -364,8 +364,8 @@ Aurora rules:
   (functional marks excepted) uses stroke-width 1.3.
 - **UI icons** (`B_UI-<name>.svg` / `UI-<name>.svg`): bare, beside a label or as the control, 16–24px,
   Rhapsody Blue on light or white on dark; in a tile only when standing in for a feature icon.
-- **Ready-made tiles** in the library: `W_<name>` (light) and `D_<name>` (dark), SVG for all 331, PNG for
-  the 271 brand icons; in HTML build tiles with the `.icon-tile` classes.
+- **Ready-made tiles** in the library: `W_<name>` (light) and `D_<name>` (dark), SVG and PNG for all 331
+  icons; in HTML build tiles with the `.icon-tile` classes.
 - Feature and benefit icons sit in a library tile: 44×44, 11px corners, 24px glyph centered; light tile
   `#E9EDF2` (`--tile`) with a `#1A81F4` glyph, dark tile white at 10% with a `#B4D8FF` glyph.
 - **Build tiles, don't download them**: 44×44, 11px corners, 24px glyph centered (10px each side); light =

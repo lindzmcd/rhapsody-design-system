@@ -408,3 +408,6 @@ then the index `project/design-system.json` last):
   mostly 0.6-0.9px. Icons card rewritten (four treatments B_/white/W_/D_, UI icons section with 24 shown,
   stroke by set, ready-made tiles), corrections entry replaced, skill/components.md/icons README updated.
   Guide v58; design system v97 (120 new SVGs).
+
+- 2026-12-07: light and dark tile PNG folders now hold all 331 icons (UI- included); Icons card, DS Icons
+  README and skill say "SVG and PNG for all 331". Guide v59; design system v100-101.
