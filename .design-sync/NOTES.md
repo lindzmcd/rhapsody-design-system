@@ -411,3 +411,13 @@ then the index `project/design-system.json` last):
 
 - 2026-12-07: light and dark tile PNG folders now hold all 331 icons (UI- included); Icons card, DS Icons
   README and skill say "SVG and PNG for all 331". Guide v59; design system v100-101.
+
+## 2026-12-10 — email signature matched to the implementation
+
+- From a screenshot of the live signature (not stored; it shows a colleague's name). Type sizes match the IT
+  package (15/13/12/12, name and link SemiBold) at a 1.867 screenshot scale, which gives: logo ~125px centred
+  on a 2px navy (#0B2C47, was teal) divider running the full text height, ~18px each side; four evenly
+  spaced lines (~6px); no phone line; banner ~32px below, left-aligned, ~400px wide. Updated the Email
+  signature card, signature-package HTML (both) + IT/employee guides + README, the two top-level copies in
+  deliverables/, skill SKILL.md (new signature rule) and components.md, corrections, DS README (its line
+  pointed at the CodeTwo banner builder as "the signature"). Guide v60; design system v105-106.

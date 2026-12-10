@@ -6,7 +6,7 @@ so yours matches the company standard. It takes about two minutes.
 WHAT YOU NEED
   - The signature template (ask IT, or use signature-standard.html
     from this package).
-  - Your name, job title, phone number, and Rhapsody email.
+  - Your name, job title, and Rhapsody email.
 
 ------------------------------------------------------------------
 OUTLOOK (new Outlook for Windows / Mac, and Outlook on the web)
@@ -17,7 +17,7 @@ OUTLOOK (new Outlook for Windows / Mac, and Outlook on the web)
   3. Open signature-standard.html in a browser, select the whole
      signature, copy it, and paste into the signature box. (Pasting the
      rendered signature keeps the logo, divider, and formatting.)
-  4. Replace the placeholders with your details: name, title, phone,
+  4. Replace the placeholders with your details: name, title, and
      email.
   5. Set it as the default for New messages and Replies/forwards.
 
@@ -40,7 +40,6 @@ FILL IN THESE FIELDS
 ------------------------------------------------------------------
   [First Last]            -> your full name
   [Job Title]             -> your job title
-  [+1 555 000 0000]       -> your phone number
   [name@rhapsody.health]  -> your Rhapsody email
 
 ------------------------------------------------------------------

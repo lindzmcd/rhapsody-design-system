@@ -28,4 +28,4 @@ Cyber Essentials Plus / ISO 27001 artwork. Those are third-party marks,
 use the official files issued by the certifying body (via Security /
 Compliance), never a recreated version.
 
-Colors: Navy #0B2C47 · Rhapsody Blue #1A81F4 · Teal #23C5BF · Gray #7E858C
+Colors: Navy #0B2C47 · Rhapsody Blue #1A81F4 · Gray #7E858C

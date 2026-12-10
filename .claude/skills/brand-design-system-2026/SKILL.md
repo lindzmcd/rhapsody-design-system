@@ -504,6 +504,11 @@ Notable patterns:
   pieces): no horizontal scroll, no clipped text, body 16px or more, columns stack. Touch targets at
   least 44×44px with about 8px between them; on interactive checklists the whole row is tappable and
   the checkbox itself is at least 24px (never the default 13px box). Buttons stay 44px pills.
+- **Employee email signature** (December 2026 layout; HTML in `deliverables/signature-package/`): text,
+  not an image. Primary logo ~125px, centered on a 2px Rhapsody Navy divider that runs the full height of
+  the text, ~18px space each side; four evenly spaced lines (~6px apart): name Poppins SemiBold 15px navy,
+  title Regular 13px #7E858C, email 12px #7E858C, `rhapsody.health →` SemiBold 12px Rhapsody Blue. No phone
+  line, quotes, taglines, or social icons. Company name is always "Rhapsody".
 - **Email signature campaign banners** come only from the Express Email Signature template
   (https://express.adobe.com/id/urn:aaid:sc:US:8454d147-db37-4f31-bfda-0847c811770a): event on Rhapsody Blue with a navy logo panel, event on
   Aurora Glow, or content with a device mockup. One banner, below the text signature, linked, with

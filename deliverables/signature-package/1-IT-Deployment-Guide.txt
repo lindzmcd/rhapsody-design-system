@@ -57,7 +57,6 @@ STEP 3 — FIELD MAPPING
 ------------------------------------------------------------------
   [First Last]          -> displayName / full name
   [Job Title]           -> title / jobTitle
-  [+1 555 000 0000]     -> telephoneNumber / mobile
   [name@rhapsody.health]-> mail (used for both the text and mailto:)
   Website link is fixed: https://rhapsody.health
 
@@ -80,7 +79,9 @@ BRAND RULES (do not change)
   - Logo: primary wordmark only (navy bar, blue letters). Never stretch,
     recolor, or drop a glow behind it. In very tight tools the R monogram
     (logos/Rhapsody_monogram_blue-navy.png) may stand in.
-  - Divider: the thin teal rule between logo and text.
+  - Divider: a 2px navy (#0B2C47) rule between logo and text, running the
+    full height of the text, with ~18px of space on each side.
+  - Lines: name, title, email, website, evenly spaced. No phone line.
   - Fonts: Poppins where supported, Arial fallback (already set).
   - Text colors: navy (#0B2C47), gray (#7E858C), Rhapsody Blue (#1A81F4)
     on a white background. No background colors, images behind text,
@@ -95,4 +96,4 @@ web), Gmail (web + mobile app), and Apple Mail. Turn images OFF and
 confirm the alt text ("Rhapsody") still identifies the sender and the
 contact details still read (they are live text, not an image).
 
-Colors: Navy #0B2C47 · Rhapsody Blue #1A81F4 · Teal #23C5BF · Gray #7E858C
+Colors: Navy #0B2C47 · Rhapsody Blue #1A81F4 · Gray #7E858C

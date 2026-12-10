@@ -153,7 +153,10 @@ side). Structure: eyebrow (mono) → headline → subhead → single CTA. Keep o
 **Email template.** Header banner options: Aurora glow, big dot, or photo. Teal seam under the header.
 Single CTA. Body in Poppins Regular. Notes for Pardot/marketing-automation build included in the card.
 
-**Email signature.** Employee signature: wordmark, teal divider, name lockup, and certifications row.
+**Email signature.** Employee signature (December 2026 layout): primary logo ~125px, centered on a 2px navy
+(#0B2C47) divider that runs the full height of the text with ~18px each side; then four evenly spaced lines
+(~6px apart): name Poppins SemiBold 15px navy, title Regular 13px gray #7E858C, email 12px gray,
+`rhapsody.health →` SemiBold 12px Rhapsody Blue. No phone line. Optional certifications row below.
 Deliverable package (HTML + IT/employee setup) lives in `deliverables/signature-package/`.
 
 **Social posts.** 1:1 square posts plus a quote banner. One device per post (dots or a light device).
