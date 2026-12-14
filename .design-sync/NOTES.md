@@ -421,3 +421,14 @@ then the index `project/design-system.json` last):
   signature card, signature-package HTML (both) + IT/employee guides + README, the two top-level copies in
   deliverables/, skill SKILL.md (new signature rule) and components.md, corrections, DS README (its line
   pointed at the CodeTwo banner builder as "the signature"). Guide v60; design system v105-106.
+
+## 2026-12-14 — slide layout rules
+
+- User: 14pt space after bullets by default; body vertically centered between headline and footer; decks
+  must use the brand table standard (it held via the skill, not via the design system, whose README only
+  said "tables: see each card"). Added a "Slide layout rules" section with two example slides to the
+  PowerPoint card; Tables card gained "In slides and documents" (no built-in PowerPoint/Word table styles);
+  Spacing card PowerPoint margin now ~0.5in sides/top with footer ~0.3in from bottom (measured from the
+  template PDF) plus the body-spacing rule. DS README now spells out the table spec and the slide rules.
+  Skill SKILL.md gained the slide layout rules; components.md table entry lost the conflicting
+  "squared-top/rounded-bottom frame". Corrections entry. Guide v61; design system v110-111.

@@ -95,7 +95,8 @@ only in the big slot; keep descriptors short. Group in rows; align baselines.
 
 **Tables.** **Navy header** row (white text), alternating white / gray-blue (`--grayblue`) body rows,
 an optional **blue result column** for the key figure, and small **status tags** (pill chips). Thin
-`--lgray` hairlines. Squared-top/rounded-bottom frame.
+`--lgray` hairlines between rows only (no vertical rules or outer border). The same standard applies in
+slides and Word documents: never use PowerPoint/Word built-in table styles.
 
 **Dot accents.** Small dot-based accents: framing/diagram shapes and the **dot-row accent** (a short
 run of dots as a divider or emphasis mark). A restrained way to bring the dots device into a component

@@ -527,6 +527,16 @@ Notable patterns:
   Best in KLAS; check with marketing before changing a number). It replaces the work-in-progress "2026 KASS"
   template and the earlier 65-slide master. For deck-editing mechanics also load the `pptx` skill; for
   slide copy and the Axon™ rules, load `rhapsody-brand`.
+- **Slide layout rules (every slide, PowerPoint or HTML):** (1) **14pt space after** every bullet and body
+  paragraph (PowerPoint Paragraph > Spacing After 14pt, set on the master; in HTML 14/960 of the slide width,
+  ~28px at 1920, ~19px at 1280; no empty lines as spacers). (2) **Vertically center the body** (bullets,
+  columns, table, chart) in the space between the headline's bottom and the footer's top; never crammed under
+  the headline with empty space below (PowerPoint: content box fills that space, Vertical alignment Middle;
+  HTML: flex column, `justify-content:center`). Headline stays fixed at the top. (3) **Tables use the brand
+  table standard**, never PowerPoint/Word built-in table styles: navy #0B2C47 header row with white Poppins
+  Medium; body rows alternating white / #E8EDF2, Poppins Regular navy, ≥12pt; #D9DFE6 hairlines between rows
+  only (no vertical rules, outer border, or heavy lines); key result column #1A81F4; color tags only in one
+  status column. Safe margin ~0.5in sides and top; footer ~0.3in from the bottom.
 
 ---
 

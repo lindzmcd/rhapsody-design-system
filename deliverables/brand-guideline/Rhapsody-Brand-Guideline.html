@@ -626,7 +626,8 @@ body{background:#eef2f6;margin:0;color:var(--navy);font-family:'Poppins',Arial,s
 <p>For a self-contained graphic, a hero, ad, or social post, keep a clear margin of about <strong>6 to 7 percent of the shorter side</strong>, with no copy, photo, or logo inside it (roughly a 40px margin on a 600px-wide graphic, scaling proportionally). That figure is correct for single graphics; multi-page documents follow their application&rsquo;s page-margin convention instead.</p>
 <ul>
   <li><strong>Web:</strong> use 6&ndash;7% for self-contained graphics. Responsive page containers use a consistent gutter of about <strong>24&ndash;40px</strong> on desktop and <strong>16&ndash;20px</strong> on mobile.</li>
-  <li><strong>PowerPoint (16:9):</strong> keep all content inside a safe margin of about <strong>0.4&ndash;0.5in</strong> from every slide edge (roughly 5&ndash;6% of the 7.5in height). Align titles and footers to that same margin.</li>
+  <li><strong>PowerPoint (16:9):</strong> keep all content inside a safe margin of about <strong>0.5in</strong> on the sides and top, as the PowerPoint template does (roughly 6&ndash;7% of the 7.5in height). Align titles and the footer logo to that same left margin; the footer itself sits lower, about 0.3in from the bottom edge.</li>
+  <li><strong>PowerPoint body spacing:</strong> <strong>14pt space after</strong> every bullet and body paragraph, and the body block <strong>vertically centered</strong> in the space between the headline and the footer, never crammed under the headline (see PowerPoint deck template).</li>
   <li><strong>Word and print documents:</strong> use standard page margins of about <strong>1in</strong> (never below 0.75in). Document margins are intentionally wider than the 6&ndash;7% graphic rule; don&rsquo;t shrink them to match it.</li>
 </ul>
 
@@ -1553,6 +1554,15 @@ body{background:#eef2f6;margin:0;color:var(--navy);font-family:'Poppins',Arial,s
   <li>Use the functional colors for state (see Color &rarr; Functional colors): green #157A4B live, orange #FA7E2E degraded, red #C0392B down. One tag per row; white text on green and red, navy text on orange.</li>
   <li>Everywhere else, let the blue result column do the emphasis; don&rsquo;t color-code whole rows or multiple data columns.</li>
 </ul>
+<h3>In slides and documents</h3>
+<p>The same standard applies to every table in a PowerPoint deck, a Word document, or a PDF, not only on the web. Build the table to this spec, never with PowerPoint&rsquo;s or Word&rsquo;s built-in table styles (their banded blue, orange, or gray themes are off-brand):</p>
+<ul>
+  <li><strong>Header row:</strong> navy #0B2C47 fill, white Poppins Medium text.</li>
+  <li><strong>Body rows:</strong> alternating white and gray-blue #E8EDF2, Poppins Regular in navy, at least 12pt on slides.</li>
+  <li><strong>Lines:</strong> thin #D9DFE6 hairlines between rows only. No vertical rules, outer border, or heavy lines.</li>
+  <li><strong>Emphasis:</strong> the key result column in Rhapsody Blue #1A81F4; color tags only in a single status column.</li>
+  <li><strong>On a slide,</strong> center the table vertically in the space between the headline and the footer (see PowerPoint deck template).</li>
+</ul>
 </div>
 
 </section><section class="ds-section" id="dot-accents" data-group="3 · Components">
@@ -2253,7 +2263,56 @@ body{background:#eef2f6;margin:0;color:var(--navy);font-family:'Poppins',Arial,s
   <li>Poppins Medium for headings and Poppins Regular for body; IBM Plex Mono for eyebrows and labels.</li>
   <li>The all-white logo on navy, Aurora Glow over navy, and Rhapsody Blue. The primary logo on white and light backgrounds.</li>
   <li>Keep to three brand colors per slide, and use the rounded-bottom container for one element per slide at most.</li>
-  <li>Keep content inside the slide safe margin of about 0.4&ndash;0.5in (see Spacing).</li>
+  <li>Keep content inside the slide safe margin of about 0.5in on the sides and top, as the template does (see Spacing).</li>
+</ul>
+
+<h3>Slide layout rules</h3>
+<p>These apply to every slide, in PowerPoint or designed in Claude.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:12px 0 10px;">
+  <figure style="margin:0;">
+    <div style="aspect-ratio:16/9;background:#fff;border:1px solid var(--lgray);border-radius:6px;position:relative;font-family:'Poppins',Arial,sans-serif;container-type:inline-size;overflow:hidden;">
+      <div style="position:absolute;left:4%;top:5.5%;width:5%;height:0.6%;background:var(--blue);"></div>
+      <div style="position:absolute;left:4%;top:9%;font-size:4.2cqw;font-weight:500;color:var(--navy);line-height:1.15;">Why teams switch to Rhapsody</div>
+      <div style="position:absolute;left:4%;right:4%;top:22%;bottom:13%;display:flex;flex-direction:column;justify-content:center;outline:1px dashed rgba(26,129,244,.45);outline-offset:4px;">
+        <ul style="margin:0;padding-left:4%;font-size:2.5cqw;color:var(--navy);line-height:1.3;">
+          <li style="margin:0 0 1.46cqw;">Onboard a new connection in minutes, not weeks</li>
+          <li style="margin:0 0 1.46cqw;">One platform for HL7, FHIR, and X12</li>
+          <li style="margin:0;">24/7 global support from integration experts</li>
+        </ul>
+      </div>
+      <div style="position:absolute;left:4%;right:4%;bottom:4%;display:flex;justify-content:space-between;align-items:flex-end;">
+        <span class="logo-i logo-bb" style="width:13%;aspect-ratio:6.897;"></span>
+        <span style="font-size:1.25cqw;color:var(--dgray);">&copy; 2026 Rhapsody. All rights reserved. &nbsp; 4</span>
+      </div>
+    </div>
+    <figcaption class="caption" style="margin:6px 0 0;">The content block (dashed) sits centered in the space between the headline and the footer, with 14pt after each bullet.</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <div style="aspect-ratio:16/9;background:#fff;border:1px solid var(--lgray);border-radius:6px;position:relative;font-family:'Poppins',Arial,sans-serif;container-type:inline-size;overflow:hidden;">
+      <div style="position:absolute;left:4%;top:5.5%;width:5%;height:0.6%;background:var(--blue);"></div>
+      <div style="position:absolute;left:4%;top:9%;font-size:4.2cqw;font-weight:500;color:var(--navy);line-height:1.15;">Results after go-live</div>
+      <div style="position:absolute;left:4%;right:4%;top:22%;bottom:13%;display:flex;flex-direction:column;justify-content:center;">
+        <table style="width:100%;border-collapse:collapse;font-size:2.1cqw;color:var(--navy);">
+          <thead><tr><th style="text-align:left;padding:1.4cqw 2cqw;background:var(--navy);color:#fff;font-weight:500;">Metric</th><th style="text-align:left;padding:1.4cqw 2cqw;background:var(--navy);color:#fff;font-weight:500;">Before</th><th style="text-align:left;padding:1.4cqw 2cqw;background:var(--navy);color:#fff;font-weight:500;">After</th></tr></thead>
+          <tbody>
+            <tr style="background:#fff;"><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;">Onboarding time</td><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;">3 weeks</td><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;color:var(--blue);">30 minutes</td></tr>
+            <tr style="background:#E8EDF2;"><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;">Interface build time</td><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;">10 days</td><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;color:var(--blue);">2 days</td></tr>
+            <tr style="background:#fff;"><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;">Unplanned downtime</td><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;">Monthly</td><td style="padding:1.2cqw 2cqw;border-bottom:1px solid #D9DFE6;color:var(--blue);">None in 1,000 days</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="position:absolute;left:4%;right:4%;bottom:4%;display:flex;justify-content:space-between;align-items:flex-end;">
+        <span class="logo-i logo-bb" style="width:13%;aspect-ratio:6.897;"></span>
+        <span style="font-size:1.25cqw;color:var(--dgray);">&copy; 2026 Rhapsody. All rights reserved. &nbsp; 5</span>
+      </div>
+    </div>
+    <figcaption class="caption" style="margin:6px 0 0;">Tables on slides use the brand table standard, also centered in the space below the headline.</figcaption>
+  </figure>
+</div>
+<ul>
+  <li><strong>14pt after every bullet.</strong> Bullet points and body paragraphs default to <strong>14pt space after</strong> each paragraph (PowerPoint: Paragraph &gt; Spacing &gt; After: 14pt; set it on the master so new text boxes inherit it). In HTML slides it is 14/960 of the slide width: about 28px on a 1920px slide, 19px on 1280px. Keep the space even; don&rsquo;t add empty lines instead.</li>
+  <li><strong>Center the content in the open space.</strong> The body (bullets, columns, a table, a chart) sits vertically centered in the space between the bottom of the headline and the top of the footer, not pushed up under the headline with empty space below. In PowerPoint, size the content box to fill that space and set Vertical alignment to Middle (Format Shape &gt; Text Box); in HTML, make the content region a flex column with <code>justify-content:center</code>. The headline stays in its fixed position at the top.</li>
+  <li><strong>Tables follow the brand table standard</strong> (see Tables), never PowerPoint&rsquo;s built-in table styles: a navy (#0B2C47) header row with white Poppins Medium text; body rows alternating white and gray-blue (#E8EDF2); thin #D9DFE6 hairlines between rows, with no vertical rules, outer border, or heavy lines; the key result column in Rhapsody Blue (#1A81F4); color tags only in a single status column. Poppins Regular navy for body text, at least 12pt. The template&rsquo;s priority table and comparison grid already use this style, so start from them.</li>
 </ul>
 <p class="caption">This template replaces the work-in-progress <em>Rhapsody PowerPoint Template - 2026 KASS</em> (November 2026) and the earlier 65-slide master, which are no longer used.</p>
 </div>
@@ -2746,6 +2805,7 @@ body{background:#eef2f6;margin:0;color:var(--navy);font-family:'Poppins',Arial,s
 <div class="corrections">
   <h3>December 2026</h3>
   <ul>
+    <li><strong>Slide layout rules:</strong> bullets and body paragraphs take 14pt space after by default; the body is vertically centered in the space between the headline and the footer, not crammed at the top; tables on slides and in documents follow the brand table standard, never PowerPoint or Word built-in table styles. The slide safe margin is now about 0.5in on the sides and top, matching the PowerPoint template.</li>
     <li><strong>Email signature spacing:</strong> matched to the signature as implemented. The divider is now a 2px Rhapsody Navy rule running the full height of the text (it was teal), with about 18px on each side; the logo is about 125px, centered on it; name, title, email, and website sit evenly spaced; the phone line is gone; the name and link are SemiBold. Campaign banners sit about 32px below, left-aligned with the logo. The IT signature package is updated to match.</li>
     <li><strong>Icon library finalized (331 icons):</strong> the library is now the standard set, with 60 new UI icons (<code>UI-</code> files) for interface controls and actions alongside the 271 brand icons, and ready-made light and dark tiles (<code>W_</code> and <code>D_</code> files). UI icon stroke is 1.3px at the 24&times;24 viewBox, reduced from 1.7px to match the adopted interface icon set; brand icons keep their lighter stroke, mostly 0.6&ndash;0.9px. The tile recipe (44px tile, 11px corners, 24px glyph, #E9EDF2) is confirmed against the library&rsquo;s tile files. All 331 are in this design system.</li>
     <li><strong>PowerPoint template final:</strong> the Rhapsody PowerPoint Template Master (.potx and .pptx, in Templates &gt; PowerPoint Template on SharePoint) replaces the work-in-progress KASS template. Start every deck from it. Its fluid dots and FY27 icons are final, and it adds photo title slides and dividers, an eight-stat grid (33 countries), diagrams, tables, and a quarterly roadmap.</li>
