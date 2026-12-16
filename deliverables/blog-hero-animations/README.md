@@ -11,8 +11,8 @@ down the page.
 | File | Use |
 |---|---|
 | `rhapsody-blog-hero-ai-governance.html` | The master. Self-contained, no webfonts, scales to any container width, and honors `prefers-reduced-motion`. Use this on the site where you can. |
-| `rhapsody-blog-hero-ai-governance.webm` | 2800×700, 24s, 285 KB. First choice where the CMS wants a video. |
-| `rhapsody-blog-hero-ai-governance.mp4` | Same, H.264, 862 KB. Safari and older fallback. |
+| `rhapsody-blog-hero-ai-governance.webm` | 2800×700, 24s, 293 KB. First choice where the CMS wants a video. |
+| `rhapsody-blog-hero-ai-governance.mp4` | Same, H.264, 818 KB. Safari and older fallback. |
 | `rhapsody-blog-hero-ai-governance-poster.png` | 2800×700 still. Video poster, reduced-motion fallback, and any surface that can't take motion. |
 
 Both videos are exactly 24.000s / 720 frames, so they loop without a jump.
@@ -21,25 +21,40 @@ Autoplay them muted, looped, and `playsinline`.
 ## AI governance hero
 
 For "The CIO's Guide to AI Governance and Automation in Healthcare."
-The loop says what the post says, without a word of copy:
+The loop is a before-and-after. It says what the post says, without a word of
+copy: the policy exists, but it can't be enforced without visibility and
+control over which AI agents are reaching the data. Then it can.
 
-- Four callers on the left: the APIs, MCP servers and AI agents reaching clinical data.
-- Two of them surface and fade back, the connections a committee never had submitted to it.
-- Each request travels to the policy layer, where light moves continuously.
-- Three clear it, get a teal check, and carry on to the data core.
-- One is held at the layer. It gets an open ring instead of a check and nothing passes.
+**Before (0–8s). Policy on paper.**
+The policy layer is a faint dashed outline, present but not holding anything.
+Two of the four callers are ghosted back to 20% — the agents nobody has
+visibility into. Every lane runs straight through to the data store and
+unverified traffic (light blue) floods across it unchecked, four at a time, in
+waves. Nothing is inspected, nothing is stopped.
 
-No red, no cross, no words. Teal check means allowed, open ring means held.
+**The turn (8–11s).** The layer solidifies. The two unseen callers come into
+view. Traffic stops flooding.
 
-**The teal dot and ring under the data core** is the grounded pulse, the
-signature that closes every motif in this system (see the **Website feature
-image** card). It is anchored to the core, not broadcasting from it, and it
-answers each approved request with one soft expansion, so the core reads as
-live and on the record rather than as a static box. It is part of the motif
-vocabulary, so leave it in unless there is a reason not to.
+**After (11–22s). Policy enforced at the point of access.**
+Requests arrive one at a time. Three reach the layer, clear it, turn teal and
+carry on to the data store, each leaving a teal check on the layer. The fourth
+is stopped: its lane past the layer is gone, its request hits the wall, recoils,
+and it never gets a check. Allowed and blocked are now two different pictures,
+not two shades of the same one.
 
-The poster is captured at t=5s, the one moment that holds the whole story: an
-approved request in flight to the core, a check on the layer, and the held ring.
+**22–24s** cross-dissolves back to the start, so the loop is seamless.
+
+No red, no cross, no words. Light blue means unverified, teal means verified
+and allowed, and a lane that simply isn't there means blocked.
+
+The poster is captured at t=19s, the governed state: three lanes checked
+through to the data, the fourth dead-ended at the layer with its request held.
+
+**On the grounded pulse.** The dot-and-ring signature that closes the motifs on
+the feature image and the tall SECURE graphic is not in this hero. In a 4:1
+band with a full-height data store there is no base to anchor it to, and
+floating it beside the store read as a stray broadcast rather than a signature.
+The motif closes on the data store instead.
 
 ## Re-rendering
 
