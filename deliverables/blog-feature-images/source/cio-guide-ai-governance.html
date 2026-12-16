@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!-- Rhapsody website feature image · 1200×630, export 2× (2400×1260)
+     Blog: "The CIO's Guide to AI Governance and Automation in Healthcare"
+     Built from templates/feature-image/source/feature-image-template.html
+     Four ✏️ slots filled. Two sanctioned tweaks for a long headline:
+     h1 46px (the "slightly long" size) and the 1.55fr column. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+  /* ——— fixed system: do not edit below ——— */
+  body{margin:0;width:1200px;height:630px;background:#0B2C47;overflow:hidden;
+    font-family:'Poppins',Arial,sans-serif;position:relative;}
+  .glow{position:absolute;right:-14%;top:-28%;width:760px;height:760px;filter:blur(70px);opacity:.5;
+    background:radial-gradient(closest-side at 42% 44%, rgba(35,197,191,.85), rgba(35,197,191,0) 72%),
+               radial-gradient(closest-side at 62% 54%, rgba(26,129,244,.9), rgba(26,129,244,0) 72%);}
+  .wrap{position:absolute;inset:0;display:grid;grid-template-columns:1.55fr 1fr;
+    align-items:center;gap:36px;padding:0 90px;}
+  .eyeb{font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:500;
+    letter-spacing:.17em;text-transform:uppercase;color:#23C5BF;margin:0 0 22px;}
+  h1{font-weight:500;font-size:46px;line-height:1.22;color:#fff;margin:0;}
+  h1 .lb{color:#B4D8FF;}
+  .mk{position:relative;display:flex;flex-direction:column;align-items:center;}
+  .mk::before{content:"";position:absolute;width:470px;height:470px;left:50%;top:42%;
+    transform:translate(-50%,-50%);border-radius:50%;
+    background:radial-gradient(circle,rgba(26,129,244,.3),rgba(26,129,244,0) 68%);}
+  .mk svg{position:relative;width:300px;height:270px;overflow:visible;}
+  .lock{position:relative;margin-top:14px;font-size:25px;font-weight:400;color:#fff;
+    letter-spacing:-0.01em;text-align:center;}
+</style></head>
+<body>
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <!-- ✏️ SLOT 1 · EYEBROW -->
+      <p class="eyeb">Blog &middot; Sagnik Bhattacharya, CEO</p>
+      <!-- ✏️ SLOT 2 · HEADLINE — one sentence, no period, sentence case -->
+      <h1>The CIO&rsquo;s guide to <span class="lb">AI&nbsp;governance and automation in&nbsp;healthcare</span></h1>
+    </div>
+    <div class="mk">
+      <!-- ✏️ SLOT 3 · MOTIF — a policy rail governing an automated pipeline:
+           connectors first (behind), light-blue tiles, teal check badge,
+           grounded pulse signature hanging from the base. -->
+      <svg viewBox="0 0 200 180" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <!-- connectors FIRST = behind everything -->
+        <g stroke="#3D6587" stroke-width="3.5">
+          <path d="M45 56v24"/>
+          <path d="M100 56v24"/>
+          <path d="M155 56v24"/>
+          <path d="M62 97h21"/>
+          <path d="M117 97h21"/>
+        </g>
+        <!-- governance rail -->
+        <g stroke="#B4D8FF" stroke-width="3">
+          <rect x="24" y="32" width="152" height="24" rx="8"/>
+          <!-- pipeline tiles -->
+          <rect x="28" y="80" width="34" height="34" rx="7"/>
+          <rect x="83" y="80" width="34" height="34" rx="7"/>
+          <rect x="138" y="80" width="34" height="34" rx="7"/>
+          <!-- agent node inside the middle tile -->
+          <circle cx="100" cy="97" r="7" stroke-width="2.8"/>
+        </g>
+        <!-- rail label -->
+        <text x="100" y="48.5" text-anchor="middle" fill="#B4D8FF" stroke="none"
+              font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="500"
+              letter-spacing="1.6">POLICY</text>
+        <!-- teal check badge, sitting on the rail's top-right corner -->
+        <circle cx="177" cy="33" r="10" fill="#23C5BF"/>
+        <path d="M172 33l3.6 3.6 6.4-7" stroke="#0B2C47" stroke-width="2.4"/>
+        <!-- grounded pulse -->
+        <path d="M100 114v12" stroke="#3D6587" stroke-width="3.5"/>
+        <circle cx="100" cy="138" r="8" fill="#23C5BF"/>
+        <circle cx="100" cy="138" r="14.5" stroke="#23C5BF" stroke-width="2.4" opacity=".45"/>
+      </svg>
+      <!-- ✏️ SLOT 4 · LOCKUP -->
+      <span class="lock">Rhapsody</span>
+    </div>
+  </div>
+</body></html>
