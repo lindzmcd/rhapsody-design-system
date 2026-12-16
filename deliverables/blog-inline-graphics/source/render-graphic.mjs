@@ -35,13 +35,22 @@ const info = await p.evaluate(() => {
         r.left < card.left - 1 || r.top < card.top - 1) && !el.classList.contains('glow'))
       over.push(`${el.className || el.tagName} ${Math.round(r.left - card.left)},${Math.round(r.top - card.top)} ${Math.round(r.width)}x${Math.round(r.height)}`);
   }
-  return { poppins, plex, over, size: [card.width, card.height] };
+  const descs = [...document.querySelectorAll('.desc')].map(el => {
+    const cs = getComputedStyle(el);
+    return [el.textContent.trim().slice(0, 28),
+            Math.round(el.getBoundingClientRect().height / parseFloat(cs.lineHeight))];
+  });
+  return { poppins, plex, over, descs, size: [card.width, card.height] };
 });
 let fail = false;
 console.log('card', info.size.join('x'), '| Poppins', info.poppins, '| IBM Plex Mono', info.plex);
 if (!info.poppins) { console.error('FAIL: Poppins did not load'); fail = true; }
 if (!info.plex) { console.error('FAIL: IBM Plex Mono did not load'); fail = true; }
 for (const o of info.over) { console.error('FAIL: element outside the card —', o); fail = true; }
+const maxLines = Number(process.env.MAX_DESC_LINES || 0);
+if (maxLines) for (const [t, n] of info.descs || []) {
+  if (n > maxLines) { console.error(`FAIL: "${t}..." wraps to ${n} lines, max ${maxLines}`); fail = true; }
+}
 await p.locator('.card').screenshot({ path: `${dir}/${base}.png` });
 await b.close();
 console.log(fail ? 'CHECKS FAILED' : `OK — ${base}.png`);

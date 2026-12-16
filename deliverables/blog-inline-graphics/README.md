@@ -5,29 +5,42 @@ for emphasis (see the **Web pages** card), so these sit in the article as a
 feature block between white and gray-blue content bands.
 
 Each one opens the way every section of the site opens: accent rule, IBM Plex
-Mono eyebrow in caps, then the headline. Tiles, connectors and the grounded
-pulse come from the feature-image motif vocabulary.
+Mono eyebrow in caps, then the headline. Tiles and connectors come from the
+feature-image motif vocabulary.
 
-| File | Post |
-|---|---|
-| `rhapsody-blog-secure-framework.png` | The SECURE framework, for "The CIO's Guide to AI Governance and Automation in Healthcare" |
+| File | Size | Post |
+|---|---|---|
+| `rhapsody-blog-secure-framework.png` | 2800×840 | The SECURE framework, horizontal. **Use this one.** |
+| `rhapsody-blog-secure-framework-tall.png` | 1520×1864 | The same content stacked vertically. Keep for a narrow slot or a social cut. |
 
 ## The SECURE framework
 
-760×932, exported at 2× (1520×1864). Designed at the live website type scale,
-so displayed at 760px the type lands on the site's own sizes: 40px Medium
-headline, 20px Medium step names, 16px Regular body, 13px mono labels.
+Six steps across, so the initials read S, E, C, U, R, E left to right and the
+block stays short in the scroll. The connector threads the steps from first
+sign-up to final evidence and ends on Evidence. Step copy is the article's,
+unchanged.
 
-The six steps run down a single column so the initials read S, E, C, U, R, E in
-order, and the connector threads them from first sign-up to final evidence. The
-grounded pulse closes the sequence on step 6, the record. Step copy is the
-article's, unchanged.
+Designed at 1400×420 and exported at 2×, the same 2800 width as the hero, so
+both drop into the same full-width slot. That also keeps the type on the live
+website scale at full width: 40px Medium headline, 20px Medium step names, 16px
+Regular body, 13px mono labels. **Place it full width, not inside the text
+column** — a six-across band scaled into an 800px column puts the body copy
+near 9px.
 
-Portrait suits a content column and reflows well on a phone. If a post ever
-needs a landscape cut, rebuild it as two columns of three filled row-first
-(S E / C U / R E), which keeps the acronym in reading order.
+If it ever has to sit inside the text column, use the tall cut, or rebuild the
+wide one as two rows of three filled row-first (S E C / U R E), which keeps the
+acronym in reading order.
+
+The grounded pulse from the motif vocabulary is on the tall cut only. In a row
+of six it reads as a seventh step, so the horizontal version ends on the
+Evidence tile instead.
 
 ## Re-rendering
+
+```bash
+cd deliverables/blog-inline-graphics/source
+MAX_DESC_LINES=2 NODE_PATH=/opt/node-tools/node_modules node render-graphic.mjs secure-framework-wide.html
+```
 
 ```bash
 cd deliverables/blog-inline-graphics/source
@@ -36,5 +49,6 @@ NODE_PATH=/opt/node-tools/node_modules node render-graphic.mjs secure-framework.
 
 The script blocks Google Fonts and injects the embedded Poppins and IBM Plex
 Mono from `templates/feature-image/source/fonts`, so it renders the same
-offline. It fails if either font didn't load or if anything overflows the card,
-then writes the PNG at 2×.
+offline. It fails if either font didn't load, if anything overflows the card,
+or, with `MAX_DESC_LINES`, if a step description wraps past that many lines and
+strands a word. Then it writes the PNG at 2×.
