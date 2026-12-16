@@ -1,0 +1,35 @@
+// RHAPSODY ANIMATED HERO · render
+//   NODE_PATH=/opt/node-tools/node_modules node render-hero.mjs ../rhapsody-blog-hero-ai-governance.html <outdir>
+// Writes <name>-poster.png (2400x1260) and a frame sequence for ffmpeg.
+// Frames are driven off the Web Animations timeline, so the loop is exact:
+// frame 0 and frame LOOP*FPS are the same image and the video loops seamlessly.
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+import { mkdirSync } from 'node:fs';
+const LOOP = 24, FPS = 30, W = 1200, H = 630;
+const file = process.argv[2], outdir = process.argv[3];
+if (!file || !outdir) { console.error('usage: node render-hero.mjs ../rhapsody-blog-hero-ai-governance.html <outdir>'); process.exit(1); }
+const dir = process.cwd(); const base = file.replace(/\.html$/, '');
+mkdirSync(outdir, { recursive: true });
+const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
+
+// poster: a representative frame at 2x, for CMS fallback and reduced motion
+const hp = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
+await hp.goto('file://' + dir + '/' + file); await hp.waitForTimeout(300);
+await hp.evaluate(() => document.getAnimations().forEach(a => a.pause()));
+await hp.evaluate(ms => document.getAnimations().forEach(a => { a.currentTime = ms; }), 9000);
+await hp.waitForTimeout(80);
+await hp.screenshot({ path: `${dir}/${base}-poster.png` });
+await hp.close();
+
+const p = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
+await p.goto('file://' + dir + '/' + file); await p.waitForTimeout(300);
+const n = await p.evaluate(() => { const a = document.getAnimations(); a.forEach(x => x.pause()); return a.length; });
+if (!n) { console.error('FAIL: no animations found'); process.exit(1); }
+const total = LOOP * FPS;
+for (let i = 0; i < total; i++) {
+  await p.evaluate(ms => document.getAnimations().forEach(a => { a.currentTime = ms; }), (i / FPS) * 1000);
+  await p.screenshot({ path: `${outdir}/f${String(i).padStart(4, '0')}.png` });
+  if (i % 120 === 0) process.stdout.write(`${i}/${total} `);
+}
+await b.close();
+console.log(`\nOK — ${total} frames in ${outdir}, poster ${base}-poster.png`);

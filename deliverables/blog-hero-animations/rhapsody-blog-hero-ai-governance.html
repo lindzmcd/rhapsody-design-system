@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     RHAPSODY ANIMATED BLOG HERO · wordless
+     Post: "The CIO's Guide to AI Governance and Automation in Healthcare"
+     Canvas 1200×630 (the SVG scales to any container width).
+     Ground: navy + Aurora, the one device. Art: the feature-image
+     line-motif vocabulary, scaled 2.5×. Motion: 24s seamless loop,
+     transform and opacity only, per the Light devices motion defaults.
+     ============================================================ -->
+<html><head><meta charset="utf-8"><title>Rhapsody blog hero · AI governance</title>
+<style>
+  :root{
+    --navy:#0B2C47; --lblue:#B4D8FF; --teal:#23C5BF; --conn:#3D6587;
+    --loop:24s;
+  }
+  html,body{margin:0;background:var(--navy);}
+  .stage{position:relative;width:1200px;height:630px;max-width:100%;
+    aspect-ratio:1200/630;background:var(--navy);overflow:hidden;}
+
+  /* ——— Aurora: one device, slow drift, teal/blue only ——— */
+  .glow{position:absolute;left:34%;top:-26%;width:900px;height:900px;
+    filter:blur(78px);opacity:.52;pointer-events:none;
+    background:
+      radial-gradient(closest-side at 40% 46%, rgba(35,197,191,.80), rgba(35,197,191,0) 72%),
+      radial-gradient(closest-side at 63% 56%, rgba(26,129,244,.90), rgba(26,129,244,0) 72%);
+    animation:drift var(--loop) ease-in-out infinite;}
+  @keyframes drift{
+    0%  {transform:translate(0,0) scale(1);}
+    50% {transform:translate(-104px,26px) scale(1.05);}
+    100%{transform:translate(0,0) scale(1);}
+  }
+
+  svg{position:absolute;inset:0;width:100%;height:100%;}
+
+  /* Shared cadence. Five callers, one every 4.8s, so the frame is never
+     empty and the 24s loop closes on itself. */
+  .caller-2,.caller-4{animation:surface var(--loop) ease-in-out infinite;}
+  @keyframes surface{            /* the connection nobody submitted, surfacing */
+    0%,100%{opacity:.22;} 46%,74%{opacity:1;}
+  }
+  .caller-4{animation-delay:-4.8s;}
+
+  .pulse{opacity:0;animation:travel var(--loop) linear infinite;}
+  @keyframes travel{             /* caller -> gate, 3s of the 24s */
+    0%     {transform:translateX(0);   opacity:0;}
+    2%     {transform:translateX(12px);opacity:1;}
+    12.5%  {transform:translateX(352px);opacity:1;}
+    15%    {transform:translateX(352px);opacity:0;}
+    100%   {transform:translateX(352px);opacity:0;}
+  }
+  .pulse.denied{animation-name:travel-held;}
+  @keyframes travel-held{        /* stops at the gate and fades: held */
+    0%     {transform:translateX(0);   opacity:0;}
+    2%     {transform:translateX(12px);opacity:1;}
+    12.5%  {transform:translateX(340px);opacity:1;}
+    18%    {transform:translateX(340px);opacity:0;}
+    100%   {transform:translateX(340px);opacity:0;}
+  }
+
+  .trunk-pulse{opacity:0;animation:trunk var(--loop) linear infinite;}
+  @keyframes trunk{              /* gate -> data core */
+    0%,13%  {transform:translateX(0);   opacity:0;}
+    15%     {transform:translateX(16px);opacity:1;}
+    24%     {transform:translateX(232px);opacity:1;}
+    26%     {transform:translateX(232px);opacity:0;}
+    100%    {transform:translateX(232px);opacity:0;}
+  }
+
+  .badge{opacity:0;animation:approve var(--loop) ease-in-out infinite;}
+  @keyframes approve{            /* the record of what was allowed */
+    0%,11%  {opacity:0;}
+    15%     {opacity:1;}
+    58%     {opacity:1;}
+    68%,100%{opacity:0;}
+  }
+  .held{opacity:0;animation:hold var(--loop) ease-in-out infinite;}
+  @keyframes hold{               /* no check: an open ring, nothing passes */
+    0%,11%  {opacity:0;}
+    16%     {opacity:.9;}
+    52%     {opacity:.9;}
+    64%,100%{opacity:0;}
+  }
+
+  /* Light travelling the policy bar: policy applied where requests meet data */
+  .sweep{animation:sweep var(--loop) ease-in-out infinite;}
+  @keyframes sweep{
+    0%  {transform:translateY(0);}
+    50% {transform:translateY(410px);}
+    100%{transform:translateY(0);}
+  }
+
+  /* The grounded pulse answers each arrival at the core */
+  .ground-ring{transform-box:view-box;transform-origin:946px 455px;
+    animation:land var(--loop) ease-out infinite;}
+  @keyframes land{
+    0%,100%{transform:scale(1);   opacity:.45;}
+    1%     {transform:scale(1.16);opacity:.16;}
+    8%     {transform:scale(1);   opacity:.45;}
+    20%    {transform:scale(1);   opacity:.45;}
+    21%    {transform:scale(1.16);opacity:.16;}
+    28%    {transform:scale(1);   opacity:.45;}
+    40%    {transform:scale(1);   opacity:.45;}
+    41%    {transform:scale(1.16);opacity:.16;}
+    48%    {transform:scale(1);   opacity:.45;}
+    80%    {transform:scale(1);   opacity:.45;}
+    81%    {transform:scale(1.16);opacity:.16;}
+    88%    {transform:scale(1);   opacity:.45;}
+  }
+  .core-node{transform-box:view-box;transform-origin:946px 315px;
+    animation:receive var(--loop) ease-in-out infinite;}
+  @keyframes receive{
+    0%,100%{opacity:.95;} 2%{opacity:1;} 10%{opacity:.95;}
+    22%{opacity:1;} 30%{opacity:.95;}
+    42%{opacity:1;} 50%{opacity:.95;}
+    82%{opacity:1;} 90%{opacity:.95;}
+  }
+
+  /* Stagger: one request every 4.8s = 20% of the loop */
+  .p1{animation-delay:0s;}      .p3{animation-delay:-19.2s;}
+  .p5{animation-delay:-14.4s;}  .p2{animation-delay:-9.6s;}
+  .p4{animation-delay:-4.8s;}
+
+  @media (prefers-reduced-motion:reduce){
+    .glow,.pulse,.trunk-pulse,.badge,.held,.sweep,.ground-ring,.core-node,
+    .caller-2,.caller-4{animation:none;}
+    .pulse,.trunk-pulse,.sweep{opacity:0;}
+    .badge{opacity:1;}
+    .held{opacity:.9;}        /* the held connection still reads as held */
+    .caller-2,.caller-4{opacity:1;}
+  }
+</style></head>
+<body>
+<div class="stage">
+  <div class="glow"></div>
+  <svg viewBox="0 0 1200 630" fill="none" stroke-linecap="round" stroke-linejoin="round"
+       role="img" aria-label="Requests from APIs, agents and MCP servers passing through a policy layer into a governed data core.">
+
+    <!-- connectors FIRST: every grey line sits behind the shapes -->
+    <g stroke="#3D6587" stroke-width="7">
+      <path d="M234 110h352"/>
+      <path class="caller-2" d="M234 212h352"/>
+      <path d="M234 315h352"/>
+      <path class="caller-4" d="M234 418h352"/>
+      <path d="M234 520h352"/>
+      <path d="M634 315h232"/>
+    </g>
+
+    <!-- callers: APIs, MCP servers, AI agents -->
+    <g stroke="#B4D8FF" stroke-width="6">
+      <g><rect x="150" y="78"  width="84" height="64" rx="16"/><circle cx="192" cy="110" r="12" stroke-width="5"/></g>
+      <g class="caller-2"><rect x="150" y="180" width="84" height="64" rx="16"/><circle cx="192" cy="212" r="12" stroke-width="5"/></g>
+      <g><rect x="150" y="283" width="84" height="64" rx="16"/><circle cx="192" cy="315" r="12" stroke-width="5"/></g>
+      <g class="caller-4"><rect x="150" y="386" width="84" height="64" rx="16"/><circle cx="192" cy="418" r="12" stroke-width="5"/></g>
+      <g><rect x="150" y="488" width="84" height="64" rx="16"/><circle cx="192" cy="520" r="12" stroke-width="5"/></g>
+    </g>
+
+    <!-- requests in flight -->
+    <g fill="#23C5BF">
+      <circle class="pulse p1" cx="234" cy="110" r="9"/>
+      <circle class="pulse p2" cx="234" cy="212" r="9"/>
+      <circle class="pulse p3" cx="234" cy="315" r="9"/>
+      <circle class="pulse denied p4" cx="234" cy="418" r="9"/>
+      <circle class="pulse p5" cx="234" cy="520" r="9"/>
+    </g>
+
+    <!-- the policy layer -->
+    <g stroke="#B4D8FF" stroke-width="6">
+      <rect x="586" y="66" width="48" height="498" rx="24"/>
+    </g>
+    <g clip-path="url(#gateClip)">
+      <path class="sweep" d="M610 90v88" stroke="#23C5BF" stroke-width="7" opacity=".75"/>
+    </g>
+    <clipPath id="gateClip"><rect x="586" y="66" width="48" height="498" rx="24"/></clipPath>
+
+    <!-- allowed: a teal check on the far side. held: an open ring, nothing passes -->
+    <g class="badge p1"><circle cx="634" cy="110" r="19" fill="#23C5BF"/><path d="M624.5 110l6.8 6.8 12.2-13.3" stroke="#0B2C47" stroke-width="4.6"/></g>
+    <g class="badge p2"><circle cx="634" cy="212" r="19" fill="#23C5BF"/><path d="M624.5 212l6.8 6.8 12.2-13.3" stroke="#0B2C47" stroke-width="4.6"/></g>
+    <g class="badge p3"><circle cx="634" cy="315" r="19" fill="#23C5BF"/><path d="M624.5 315l6.8 6.8 12.2-13.3" stroke="#0B2C47" stroke-width="4.6"/></g>
+    <g class="held  p4"><circle cx="634" cy="418" r="19" stroke="#B4D8FF" stroke-width="5"/></g>
+    <g class="badge p5"><circle cx="634" cy="520" r="19" fill="#23C5BF"/><path d="M624.5 520l6.8 6.8 12.2-13.3" stroke="#0B2C47" stroke-width="4.6"/></g>
+
+    <!-- approved requests continuing to the data -->
+    <g fill="#23C5BF">
+      <circle class="trunk-pulse p1" cx="634" cy="315" r="9"/>
+      <circle class="trunk-pulse p2" cx="634" cy="315" r="9"/>
+      <circle class="trunk-pulse p3" cx="634" cy="315" r="9"/>
+      <circle class="trunk-pulse p5" cx="634" cy="315" r="9"/>
+    </g>
+
+    <!-- the clinical and administrative data -->
+    <g stroke="#B4D8FF" stroke-width="6">
+      <rect x="866" y="235" width="160" height="160" rx="34"/>
+      <circle class="core-node" cx="946" cy="315" r="30" stroke-width="5.5"/>
+    </g>
+
+    <!-- grounded pulse: the signature -->
+    <path d="M946 395v30" stroke="#3D6587" stroke-width="7"/>
+    <circle cx="946" cy="455" r="20" fill="#23C5BF"/>
+    <circle class="ground-ring" cx="946" cy="455" r="36" stroke="#23C5BF" stroke-width="5" opacity=".45"/>
+  </svg>
+</div>
+</body></html>
