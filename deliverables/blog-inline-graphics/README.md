@@ -10,7 +10,7 @@ feature-image motif vocabulary.
 
 | File | Size | Post |
 |---|---|---|
-| `rhapsody-blog-secure-framework.png` | 2800×840 | The SECURE framework, horizontal. **Use this one.** |
+| `rhapsody-blog-secure-framework.png` | 2800×800 | The SECURE framework, horizontal. **Use this one.** |
 | `rhapsody-blog-secure-framework-tall.png` | 1520×1864 | The same content stacked vertically. Keep for a narrow slot or a social cut. |
 
 ## The SECURE framework
@@ -20,10 +20,10 @@ block stays short in the scroll. The connector threads the steps from first
 sign-up to final evidence and ends on Evidence. Step copy is the article's,
 unchanged.
 
-Designed at 1400×420 and exported at 2×, the same 2800 width as the hero, so
+Designed at 1400×400 and exported at 2×, the same 2800 width as the hero, so
 both drop into the same full-width slot. That also keeps the type on the live
-website scale at full width: 40px Medium headline, 20px Medium step names, 16px
-Regular body, 13px mono labels. **Place it full width, not inside the text
+website scale at full width: 40px Medium headline, 20px Medium step names and
+16px Regular body. The tiles carry the order, so the steps aren't numbered. **Place it full width, not inside the text
 column** — a six-across band scaled into an 800px column puts the body copy
 near 9px.
 
