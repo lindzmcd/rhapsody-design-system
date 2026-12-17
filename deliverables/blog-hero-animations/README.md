@@ -5,17 +5,23 @@ Aurora glow (the one light device) and line art in the feature-image motif
 vocabulary. Motion follows the **Light devices** card: a seamless loop,
 slow ease-in-out, transform and opacity only, no flashing.
 
-A 4:1 band at 2800×700, so the hero sets the tone without pushing the article
+A 4:1 band at 2800×700, so a hero sets the tone without pushing the article
 down the page.
+
+Two of them so far, built on the same grid and the same vocabulary so they read
+as a pair: **AI governance** and **integration automation**. Each ships as four
+files under the same stem.
 
 | File | Use |
 |---|---|
-| `rhapsody-blog-hero-ai-governance.html` | The master. Self-contained, no webfonts, scales to any container width, and honors `prefers-reduced-motion`. Use this on the site where you can. |
-| `rhapsody-blog-hero-ai-governance.webm` | 2800×700, 10s, 100 KB. First choice where the CMS wants a video. |
-| `rhapsody-blog-hero-ai-governance.mp4` | Same, H.264, 384 KB. Safari and older fallback. |
-| `rhapsody-blog-hero-ai-governance-poster.png` | 2800×700 still. Video poster, reduced-motion fallback, and any surface that can't take motion. |
+| `<stem>.html` | The master. Self-contained, no webfonts, scales to any container width, and honors `prefers-reduced-motion`. Use this on the site where you can. |
+| `<stem>.webm` | 2800×700, 10s, around 100 KB. First choice where the CMS wants a video. |
+| `<stem>.mp4` | Same, H.264, around 400 KB. Safari and older fallback. |
+| `<stem>-poster.png` | 2800×700 still. Video poster, reduced-motion fallback, and any surface that can't take motion. |
 
-Both videos are exactly 10.000s / 300 frames, so they loop without a jump.
+Stems: `rhapsody-blog-hero-ai-governance`, `rhapsody-blog-hero-automation-integration`.
+
+Every video is exactly 10.000s / 300 frames, so they loop without a jump.
 Autoplay them muted, looped, and `playsinline`.
 
 ## AI governance hero
@@ -63,12 +69,42 @@ is for ambient drift; this is a narrative scene, and at 20s the one moment that
 carries the message would be on screen once a cycle. At 10s it repeats often
 enough to be read. The Aurora drift still runs the full 10s, slow and unhurried.
 
+## Integration automation hero
+
+The companion piece, for the automation half of the same post. Same band, same
+ground, same line vocabulary, deliberately a different shape of motion: the
+governance hero holds still and lets traffic move, this one builds itself.
+
+- **A source system on the left, a destination on the right.** The three rows
+  inside each one are the three lanes, so every lane starts and ends on
+  something real.
+- **The work between them builds itself.** A lane draws out of the source, the
+  interface it needs appears on the way, and the rest of the lane draws on to
+  the destination. Nothing is dragged into place.
+- **A teal check lands on each interface.** That is the one beat that waits on
+  a person: the automation does the building, a human signs it off.
+- **Only then does data move.** A teal request runs the finished lane end to
+  end, passing behind the interface it travels through.
+- **Three lanes, staggered down and to the right**, each starting before the
+  last has finished, so the piece reads as a line running rather than three
+  separate events. All three stand complete, the set clears, and it builds the
+  next one.
+
+The interfaces are offset in x as well as y on purpose. Stacked in a column
+they read as a single moving part; on a diagonal they read as a run of work.
+
+The poster is captured at t=6.6s: three lanes complete and signed off, with a
+request in flight on the bottom one.
+
 ## Re-rendering
 
 ```bash
 cd deliverables/blog-hero-animations/source
-NODE_PATH=/opt/node-tools/node_modules node render-hero.mjs ../rhapsody-blog-hero-ai-governance.html /tmp/frames
+NODE_PATH=/opt/node-tools/node_modules node render-hero.mjs ../<stem>.html /tmp/frames <poster-ms>
 ```
+
+`<poster-ms>` is the moment to freeze for the poster: 5000 for the governance
+hero, 6600 for the automation one. It defaults to 5000.
 
 The script drives the Web Animations timeline rather than recording in real
 time, so frame 0 and frame 300 are the same image and the loop is exact. It
