@@ -15,11 +15,18 @@ files under the same stem.
 | File | Use |
 |---|---|
 | `<stem>.html` | The master. Self-contained, no webfonts, scales to any container width, and honors `prefers-reduced-motion`. Use this on the site where you can. |
-| `<stem>.webm` | 2800×700, 10s, around 100 KB. First choice where the CMS wants a video. |
-| `<stem>.mp4` | Same, H.264, around 400 KB. Safari and older fallback. |
+| `<stem>.webm` | 2800×700, 10s. First choice where the CMS wants a video. |
+| `<stem>.mp4` | Same, H.264. Safari and older fallback. |
 | `<stem>-poster.png` | 2800×700 still. Video poster, reduced-motion fallback, and any surface that can't take motion. |
 
-Stems: `rhapsody-blog-hero-ai-governance`, `rhapsody-blog-hero-automation-integration`.
+| Stem | WebM | MP4 |
+|---|---|---|
+| `rhapsody-blog-hero-ai-governance` | 101 KB | 384 KB |
+| `rhapsody-blog-hero-automation-integration` | 465 KB | 688 KB |
+
+The automation hero costs more because the whole field is in motion rather
+than a handful of marks. Both stay inside the 1 MB the Light devices card
+asks of a hero loop.
 
 Every video is exactly 10.000s / 300 frames, so they loop without a jump.
 Autoplay them muted, looped, and `playsinline`.
@@ -71,30 +78,33 @@ enough to be read. The Aurora drift still runs the full 10s, slow and unhurried.
 
 ## Integration automation hero
 
-The companion piece, for the automation half of the same post. Same band, same
-ground, same line vocabulary, deliberately a different shape of motion: the
-governance hero holds still and lets traffic move, this one builds itself.
+The companion piece, for the automation half of the same post. Same ground,
+same palette, same line vocabulary — and deliberately a different structure,
+so the two are never mistaken for one another. No callers, no gate, no
+left-to-right traffic. There are no endpoints in this one at all.
 
-- **A source system on the left, a destination on the right.** The three rows
-  inside each one are the three lanes, so every lane starts and ends on
-  something real.
-- **The work between them builds itself.** A lane draws out of the source, the
-  interface it needs appears on the way, and the rest of the lane draws on to
-  the destination. Nothing is dragged into place.
-- **A teal check lands on each interface.** That is the one beat that waits on
-  a person: the automation does the building, a human signs it off.
-- **Only then does data move.** A teal request runs the finished lane end to
-  end, passing behind the interface it travels through.
-- **Three lanes, staggered down and to the right**, each starting before the
-  last has finished, so the piece reads as a line running rather than three
-  separate events. All three stand complete, the set clears, and it builds the
-  next one.
+- **A field of interfaces**, three rows deep and the full width of the band,
+  wired to their neighbours in a lattice. At the start of a pass nothing is
+  built: the whole field sits as faint outlines.
+- **A wave crosses the band, left to right.** Each interface draws itself in,
+  flares teal the instant it lands, and the mesh wires it to the ones beside
+  it. Teal appears only at that instant, so it stays an accent travelling
+  across the field rather than a colour the piece sits in.
+- **The field stands complete for a couple of seconds**, then clears the same
+  way it arrived, and the next pass begins. Nothing is lit at the loop
+  boundary, so the restart is invisible.
 
-The interfaces are offset in x as well as y on purpose. Stacked in a column
-they read as a single moving part; on a diagonal they read as a run of work.
+It is the volume that carries the message, not any one object. This is work
+nobody is doing by hand, running continuously and finishing faster than you
+can follow any single piece of it.
 
-The poster is captured at t=6.6s: three lanes complete and signed off, with a
-request in flight on the bottom one.
+Every element shares one set of keyframes and is phased by a negative
+`animation-delay` derived from its x position. That is what makes the wave,
+and it keeps the file small: one build, one flare, one wire, 57 delays.
+
+The poster is captured at t=2.4s, mid-wave: the built mesh behind, the teal
+flare band at the front of the wave, the field still to come ahead of it. The
+fully built frame is flatter and makes a worse still.
 
 ## Re-rendering
 
@@ -104,7 +114,11 @@ NODE_PATH=/opt/node-tools/node_modules node render-hero.mjs ../<stem>.html /tmp/
 ```
 
 `<poster-ms>` is the moment to freeze for the poster: 5000 for the governance
-hero, 6600 for the automation one. It defaults to 5000.
+hero, 2400 for the automation one. It defaults to 5000.
+
+Each capture waits two animation frames before the screenshot. Seeking a
+paused animation does not repaint straight away — composited opacity can lag
+a frame — and without that wait a few elements render a stale state.
 
 The script drives the Web Animations timeline rather than recording in real
 time, so frame 0 and frame 300 are the same image and the loop is exact. It
