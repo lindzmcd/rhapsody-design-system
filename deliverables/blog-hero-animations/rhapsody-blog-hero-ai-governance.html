@@ -8,10 +8,11 @@
        Four callers on the left: the APIs, MCP servers and AI agents reaching
        clinical data. A policy layer stands between them and the data, and it
        is enforced, so the second caller's lane past the layer does not exist.
-       Requests arrive one at a time. Three reach the layer, clear it, turn
-       teal and carry on to the data, each leaving a teal check. The second
-       runs at the layer, is stopped, recoils, and a beat later a light-blue
-       cross lands where it came to rest. Badges clear and the scene repeats.
+       Requests arrive one at a time, light blue and unverified. Three enter
+       the gate and come out the other side teal, verified, and carry on to
+       the data. The second runs at the gate, is caught, recoils, and a beat
+       later a light-blue cross lands where it came to rest. Then it repeats.
+       The gate does the work; nothing moves along it.
 
      Ground: navy + Aurora, the one device. Art: the feature-image line-motif
      vocabulary. Motion: transform and opacity only, per the Light devices
@@ -39,41 +40,37 @@
 
   svg{position:absolute;inset:0;width:100%;height:100%;}
 
-  /* ——— requests, checks and the one refusal ——— */
-  @keyframes r0{0%{transform:translateX(0);opacity:0} 5.0%{transform:translateX(0);opacity:0} 6.8%{transform:translateX(58px);opacity:1} 19.0%{transform:translateX(452px);opacity:1} 19.5%{transform:translateX(452px);opacity:0} 100%{transform:translateX(452px);opacity:0}}
+  /* ——— requests through the gate, and the one refusal ——— */
+  @keyframes r0{0%{transform:translateX(0);opacity:0} 5.0%{transform:translateX(0);opacity:0} 6.8%{transform:translateX(58px);opacity:1} 19.681%{transform:translateX(474px);opacity:1} 20.081%{transform:translateX(474px);opacity:0} 100%{transform:translateX(474px);opacity:0}}
   .r0{animation:r0 var(--loop) linear infinite;}
-  @keyframes v0{0%{transform:translateX(452px);opacity:0} 19.0%{transform:translateX(452px);opacity:0} 19.4%{transform:translateX(465px);opacity:1} 35.0%{transform:translateX(955px);opacity:1} 36.0%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
+  @keyframes v0{0%{transform:translateX(474px);opacity:0} 19.681%{transform:translateX(474px);opacity:0} 20.081%{transform:translateX(486px);opacity:1} 35.681%{transform:translateX(955px);opacity:1} 36.681%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
   .v0{animation:v0 var(--loop) linear infinite;}
-  @keyframes ck0{0%{opacity:0;transform:scale(.5)} 18.5%{opacity:0;transform:scale(.5)} 20.6%{opacity:1;transform:scale(1.15)} 22.0%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
-  .ck0{opacity:0;transform-origin:650px 72px;animation:ck0 var(--loop) ease-out infinite;}
   @keyframes r1{0%{transform:translateX(0);opacity:0} 16.0%{transform:translateX(0);opacity:0} 17.8%{transform:translateX(58px);opacity:1} 30.0%{transform:translateX(452px);opacity:1} 32.2%{transform:translateX(392px);opacity:1} 34.5%{transform:translateX(414px);opacity:1} 39.0%{transform:translateX(414px);opacity:0} 100%{transform:translateX(414px);opacity:0}}
   .r1{animation:r1 var(--loop) linear infinite;}
-  @keyframes r2{0%{transform:translateX(0);opacity:0} 27.0%{transform:translateX(0);opacity:0} 28.8%{transform:translateX(58px);opacity:1} 41.0%{transform:translateX(452px);opacity:1} 41.5%{transform:translateX(452px);opacity:0} 100%{transform:translateX(452px);opacity:0}}
+  @keyframes r2{0%{transform:translateX(0);opacity:0} 27.0%{transform:translateX(0);opacity:0} 28.8%{transform:translateX(58px);opacity:1} 41.681%{transform:translateX(474px);opacity:1} 42.081%{transform:translateX(474px);opacity:0} 100%{transform:translateX(474px);opacity:0}}
   .r2{animation:r2 var(--loop) linear infinite;}
-  @keyframes v2{0%{transform:translateX(452px);opacity:0} 41.0%{transform:translateX(452px);opacity:0} 41.4%{transform:translateX(465px);opacity:1} 57.0%{transform:translateX(955px);opacity:1} 58.0%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
+  @keyframes v2{0%{transform:translateX(474px);opacity:0} 41.681%{transform:translateX(474px);opacity:0} 42.081%{transform:translateX(486px);opacity:1} 57.681%{transform:translateX(955px);opacity:1} 58.681%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
   .v2{animation:v2 var(--loop) linear infinite;}
-  @keyframes ck2{0%{opacity:0;transform:scale(.5)} 40.5%{opacity:0;transform:scale(.5)} 42.6%{opacity:1;transform:scale(1.15)} 44.0%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
-  .ck2{opacity:0;transform-origin:650px 212px;animation:ck2 var(--loop) ease-out infinite;}
-  @keyframes r3{0%{transform:translateX(0);opacity:0} 38.0%{transform:translateX(0);opacity:0} 39.8%{transform:translateX(58px);opacity:1} 52.0%{transform:translateX(452px);opacity:1} 52.5%{transform:translateX(452px);opacity:0} 100%{transform:translateX(452px);opacity:0}}
+  @keyframes r3{0%{transform:translateX(0);opacity:0} 38.0%{transform:translateX(0);opacity:0} 39.8%{transform:translateX(58px);opacity:1} 52.681%{transform:translateX(474px);opacity:1} 53.081%{transform:translateX(474px);opacity:0} 100%{transform:translateX(474px);opacity:0}}
   .r3{animation:r3 var(--loop) linear infinite;}
-  @keyframes v3{0%{transform:translateX(452px);opacity:0} 52.0%{transform:translateX(452px);opacity:0} 52.4%{transform:translateX(465px);opacity:1} 68.0%{transform:translateX(955px);opacity:1} 69.0%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
+  @keyframes v3{0%{transform:translateX(474px);opacity:0} 52.681%{transform:translateX(474px);opacity:0} 53.081%{transform:translateX(486px);opacity:1} 68.681%{transform:translateX(955px);opacity:1} 69.681%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
   .v3{animation:v3 var(--loop) linear infinite;}
-  @keyframes ck3{0%{opacity:0;transform:scale(.5)} 51.5%{opacity:0;transform:scale(.5)} 53.6%{opacity:1;transform:scale(1.15)} 55.0%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
-  .ck3{opacity:0;transform-origin:650px 282px;animation:ck3 var(--loop) ease-out infinite;}
   @keyframes xb{0%{opacity:0;transform:scale(.5)} 42.0%{opacity:0;transform:scale(.5)} 44.7%{opacity:1;transform:scale(1.15)} 46.5%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
   .xb{opacity:0;transform-origin:568px 142px;animation:xb var(--loop) ease-out infinite;}
 
   @media (prefers-reduced-motion:reduce){
-    .glow,[class^="r"],[class^="v"],[class^="ck"],.xb{animation:none;}
+    .glow,[class^="r"],[class^="v"],.xb{animation:none;}
     [class^="r"],[class^="v"]{opacity:0;}
-    [class^="ck"],.xb{opacity:1;transform:none;}
+    .xb{opacity:1;transform:none;}
+    .r3{opacity:1;transform:translateX(387px);}   /* one on its way in */
+    .v2{opacity:1;transform:translateX(735px);}   /* one cleared, on its way to the data */
   }
 </style></head>
 <body>
 <div class="stage">
   <div class="glow"></div>
   <svg viewBox="0 0 1400 350" fill="none" stroke-linecap="round" stroke-linejoin="round"
-       role="img" aria-label="Four AI agents send requests to clinical data through a policy layer. Three are checked through to the data. The second is stopped at the layer, its lane past the layer does not exist, and it is marked with a cross.">
+       role="img" aria-label="Four AI agents send requests to clinical data through a policy layer. Three pass through it to the data. The second is stopped at the layer, its lane past the layer does not exist, and marked with a cross.">
 
     <!-- lanes up to the layer: every caller can reach it -->
     <g stroke="#3D6587" stroke-width="6">
@@ -112,17 +109,13 @@
       <circle class="v3" cx="154" cy="282" r="8"/>
     </g>
 
-    <!-- the policy layer, enforced -->
+    <!-- the policy layer: the gate itself. It passes a request or catches it. -->
     <g stroke="#B4D8FF" stroke-width="5">
       <rect x="606" y="26" width="44" height="298" rx="22"/>
     </g>
 
-    <!-- allowed: a teal check on the far side of the layer -->
-    <g class="ck0"><circle cx="650" cy="72" r="15" fill="#23C5BF"/><path d="M642.5 72l5.4 5.4 9.6-10.5" stroke="#0B2C47" stroke-width="3.8"/></g>
-    <g class="ck2"><circle cx="650" cy="212" r="15" fill="#23C5BF"/><path d="M642.5 212l5.4 5.4 9.6-10.5" stroke="#0B2C47" stroke-width="3.8"/></g>
-    <g class="ck3"><circle cx="650" cy="282" r="15" fill="#23C5BF"/><path d="M642.5 282l5.4 5.4 9.6-10.5" stroke="#0B2C47" stroke-width="3.8"/></g>
 
-    <!-- stopped: the refusal lands where the request came to rest, short of the layer -->
+    <!-- refused: the gate caught it. The mark lands where the request came to rest. -->
     <g class="xb"><circle cx="568" cy="142" r="15" fill="#B4D8FF"/><path d="M562 136l12 12M574 136l-12 12" stroke="#0B2C47" stroke-width="3.8"/></g>
 
     <!-- the clinical and administrative data -->

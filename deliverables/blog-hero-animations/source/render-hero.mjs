@@ -12,12 +12,12 @@ const dir = process.cwd(); const base = file.replace(/\.html$/, '');
 mkdirSync(outdir, { recursive: true });
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
 
-// poster at 2x: t=5.9s, the fullest frame — three checks up, the refusal up,
-// and one verified request still in flight to the data
+// poster at 2x: t=5.0s — one request on its way in, one cleared and leaving
+// the gate in teal, and the refusal standing where the caught one stopped
 const hp = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
 await hp.goto('file://' + dir + '/' + file); await hp.waitForTimeout(300);
 await hp.evaluate(() => document.getAnimations().forEach(a => a.pause()));
-await hp.evaluate(ms => document.getAnimations().forEach(a => { a.currentTime = ms; }), 5900);
+await hp.evaluate(ms => document.getAnimations().forEach(a => { a.currentTime = ms; }), 5000);
 await hp.waitForTimeout(80);
 await hp.screenshot({ path: `${dir}/${base}-poster.png` });
 await hp.close();
