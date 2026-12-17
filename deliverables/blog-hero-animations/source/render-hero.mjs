@@ -13,7 +13,7 @@ mkdirSync(outdir, { recursive: true });
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
 
 // poster at 2x: t=5.0s — one request on its way in, one cleared and leaving
-// the gate in teal, and the refusal standing where the caught one stopped
+// the gate in teal, and the refusal sitting in the gate
 const hp = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
 await hp.goto('file://' + dir + '/' + file); await hp.waitForTimeout(300);
 await hp.evaluate(() => document.getAnimations().forEach(a => a.pause()));

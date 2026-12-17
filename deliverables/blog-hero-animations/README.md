@@ -35,8 +35,9 @@ reach the data and stop the ones that shouldn't.
   The colour change happens inside the gate, so clearing it is the moment of
   permission.
 - **The second request runs at the gate, is caught and recoils.** A beat after
-  it has gone, a light-blue cross lands where it came to rest. The delay is
-  deliberate: the refusal is the gate answering, not the request failing.
+  it has gone, a light-blue cross lands in the gate on that lane. The delay
+  and the placement both say the same thing: the refusal is the gate
+  answering, not the request failing on its own.
 - **Its route past the gate is there, and stays empty.** Every caller has a
   path to the data, so the refusal is a decision made at the gate rather than
   something settled before the request was ever sent. The empty stretch of
@@ -45,10 +46,10 @@ reach the data and stop the ones that shouldn't.
   screen roughly every ten seconds rather than once in a long cycle.
 
 No red, no words. Light blue means unverified, teal means verified and allowed,
-and a cross short of the gate with an empty route beyond it means refused.
+and a cross in the gate with an empty route beyond it means refused.
 
 The poster is captured at t=5.0s: one request on its way in, one cleared and
-leaving the gate in teal, and the cross standing where the caught one stopped.
+leaving the gate in teal, and the cross sitting in the gate.
 The reduced-motion still freezes the same three facts.
 
 **On the grounded pulse.** The dot-and-ring signature that closes the motifs on

@@ -11,8 +11,8 @@
        All four have a route to the data. Requests arrive one at a time,
        light blue and unverified. Three enter the gate and come out the other
        side teal, verified, and carry on. The second runs at the gate, is
-       caught, recoils, and a beat later a light-blue cross lands where it
-       came to rest, its route past the gate left empty. Then it repeats.
+       caught, recoils, and a beat later a light-blue cross lands in the gate
+       on that lane, its route past the gate left empty. Then it repeats.
        The gate does the work; nothing moves along it.
 
      Ground: navy + Aurora, the one device. Art: the feature-image line-motif
@@ -57,7 +57,7 @@
   @keyframes v3{0%{transform:translateX(474px);opacity:0} 52.681%{transform:translateX(474px);opacity:0} 53.081%{transform:translateX(486px);opacity:1} 68.681%{transform:translateX(955px);opacity:1} 69.681%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
   .v3{animation:v3 var(--loop) linear infinite;}
   @keyframes xb{0%{opacity:0;transform:scale(.5)} 42.0%{opacity:0;transform:scale(.5)} 44.7%{opacity:1;transform:scale(1.15)} 46.5%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
-  .xb{opacity:0;transform-origin:568px 142px;animation:xb var(--loop) ease-out infinite;}
+  .xb{opacity:0;transform-origin:628px 142px;animation:xb var(--loop) ease-out infinite;}
 
   @media (prefers-reduced-motion:reduce){
     .glow,[class^="r"],[class^="v"],.xb{animation:none;}
@@ -71,7 +71,7 @@
 <div class="stage">
   <div class="glow"></div>
   <svg viewBox="0 0 1400 350" fill="none" stroke-linecap="round" stroke-linejoin="round"
-       role="img" aria-label="Four AI agents send requests to clinical data through a policy layer. Three pass through it to the data. The second is caught at the layer and marked with a cross, and its route past the layer stays empty.">
+       role="img" aria-label="Four AI agents send requests to clinical data through a policy layer. Three pass through it to the data. The second is caught at the layer, which marks it with a cross, and its route past the layer stays empty.">
 
     <!-- lanes up to the layer: every caller can reach it -->
     <g stroke="#3D6587" stroke-width="6">
@@ -117,8 +117,8 @@
     </g>
 
 
-    <!-- refused: the gate caught it. The mark lands where the request came to rest. -->
-    <g class="xb"><circle cx="568" cy="142" r="15" fill="#B4D8FF"/><path d="M562 136l12 12M574 136l-12 12" stroke="#0B2C47" stroke-width="3.8"/></g>
+    <!-- refused: the gate caught it, and the mark lands in the gate itself. -->
+    <g class="xb"><circle cx="628" cy="142" r="14" fill="#B4D8FF"/><path d="M622.5 136.5l11 11M633.5 136.5l-11 11" stroke="#0B2C47" stroke-width="3.6"/></g>
 
     <!-- the clinical and administrative data -->
     <g stroke="#B4D8FF" stroke-width="5">
