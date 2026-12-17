@@ -26,7 +26,7 @@ the policy is enforced at the point of access, so you can see which agents
 reach the data and stop the ones that shouldn't.
 
 - **Four callers on the left** — the APIs, MCP servers and AI agents reaching
-  clinical data. All four can reach the policy layer.
+  clinical data. All four can reach the policy layer, and all four have a route beyond it.
 - **The layer is the gate, and it is the only thing doing the work.** Nothing
   travels along it and nothing is marked on it. A request either goes through
   it or is caught by it.
@@ -34,18 +34,18 @@ reach the data and stop the ones that shouldn't.
   gate and come out the far side teal — verified — and carry on to the data.
   The colour change happens inside the gate, so clearing it is the moment of
   permission.
-- **The second caller has no lane past the gate.** That absence is permanent
-  and visible in a still: policy is applied where the request meets the data,
-  so there is nothing for it to travel on.
-- **Its request runs at the gate, is caught and recoils.** A beat after it has
-  gone, a light-blue cross lands where it came to rest. The delay is
+- **The second request runs at the gate, is caught and recoils.** A beat after
+  it has gone, a light-blue cross lands where it came to rest. The delay is
   deliberate: the refusal is the gate answering, not the request failing.
+- **Its route past the gate is there, and stays empty.** Every caller has a
+  path to the data, so the refusal is a decision made at the gate rather than
+  something settled before the request was ever sent. The empty stretch of
+  track is what blocked looks like.
 - The cross clears in the last second and the scene repeats, so the block is on
   screen roughly every ten seconds rather than once in a long cycle.
 
 No red, no words. Light blue means unverified, teal means verified and allowed,
-a cross short of the gate means refused, and a lane that isn't there means the
-caller never had a route.
+and a cross short of the gate with an empty route beyond it means refused.
 
 The poster is captured at t=5.0s: one request on its way in, one cleared and
 leaving the gate in teal, and the cross standing where the caught one stopped.

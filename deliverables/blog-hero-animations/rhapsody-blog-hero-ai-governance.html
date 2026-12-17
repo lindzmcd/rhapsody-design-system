@@ -8,10 +8,11 @@
        Four callers on the left: the APIs, MCP servers and AI agents reaching
        clinical data. A policy layer stands between them and the data, and it
        is enforced, so the second caller's lane past the layer does not exist.
-       Requests arrive one at a time, light blue and unverified. Three enter
-       the gate and come out the other side teal, verified, and carry on to
-       the data. The second runs at the gate, is caught, recoils, and a beat
-       later a light-blue cross lands where it came to rest. Then it repeats.
+       All four have a route to the data. Requests arrive one at a time,
+       light blue and unverified. Three enter the gate and come out the other
+       side teal, verified, and carry on. The second runs at the gate, is
+       caught, recoils, and a beat later a light-blue cross lands where it
+       came to rest, its route past the gate left empty. Then it repeats.
        The gate does the work; nothing moves along it.
 
      Ground: navy + Aurora, the one device. Art: the feature-image line-motif
@@ -70,7 +71,7 @@
 <div class="stage">
   <div class="glow"></div>
   <svg viewBox="0 0 1400 350" fill="none" stroke-linecap="round" stroke-linejoin="round"
-       role="img" aria-label="Four AI agents send requests to clinical data through a policy layer. Three pass through it to the data. The second is stopped at the layer, its lane past the layer does not exist, and marked with a cross.">
+       role="img" aria-label="Four AI agents send requests to clinical data through a policy layer. Three pass through it to the data. The second is caught at the layer and marked with a cross, and its route past the layer stays empty.">
 
     <!-- lanes up to the layer: every caller can reach it -->
     <g stroke="#3D6587" stroke-width="6">
@@ -79,10 +80,11 @@
       <path d="M154 212H606"/>
       <path d="M154 282H606"/>
     </g>
-    <!-- lanes past the layer. The blocked caller has none: policy is applied
-         where the request meets the data, so there is nothing to travel. -->
+    <!-- lanes past the layer. Every caller has a route to the data: the
+         second is refused at the gate, not missing a path to begin with. -->
     <g stroke="#3D6587" stroke-width="6">
       <path d="M650 72H1140"/>
+      <path d="M650 142H1140"/>
       <path d="M650 212H1140"/>
       <path d="M650 282H1140"/>
     </g>
