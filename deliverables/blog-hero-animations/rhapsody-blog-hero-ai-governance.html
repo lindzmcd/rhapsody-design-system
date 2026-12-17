@@ -4,19 +4,14 @@
      Post: "The CIO's Guide to AI Governance and Automation in Healthcare"
      Canvas 1400x350, exported at 2x = 2800x700.
 
-     THE STORY, in one 24s loop and no words:
-       0-8s    You have a policy, but you cannot enforce it. The layer is a
-               faint dashed outline. Two callers are ghosted, because nobody
-               can see them. All four lanes run straight through to the data
-               and unverified traffic floods across, unchecked.
-       8-11s   Governance arrives. The layer solidifies and the unseen
-               callers come into view.
-       11-22s  Now the policy is applied where the request meets the data.
-               Requests come one at a time. Three clear the layer, turn teal
-               and carry on. The fourth is stopped: its lane past the layer
-               is gone, its request hits the wall and recoils, and it gets
-               no check.
-       22-24s  Cross-dissolve back to the start.
+     THE SCENE, looping every 10s and no words:
+       Four callers on the left: the APIs, MCP servers and AI agents reaching
+       clinical data. A policy layer stands between them and the data, and it
+       is enforced, so the second caller's lane past the layer does not exist.
+       Requests arrive one at a time. Three reach the layer, clear it, turn
+       teal and carry on to the data, each leaving a teal check. The second
+       runs at the layer, is stopped, recoils, and a beat later a light-blue
+       cross lands where it came to rest. Badges clear and the scene repeats.
 
      Ground: navy + Aurora, the one device. Art: the feature-image line-motif
      vocabulary. Motion: transform and opacity only, per the Light devices
@@ -24,7 +19,7 @@
      ============================================================ -->
 <html><head><meta charset="utf-8"><title>Rhapsody blog hero &middot; AI governance</title>
 <style>
-  :root{--navy:#0B2C47;--lblue:#B4D8FF;--teal:#23C5BF;--conn:#3D6587;--loop:24s;}
+  :root{--navy:#0B2C47;--lblue:#B4D8FF;--teal:#23C5BF;--conn:#3D6587;--loop:10s;}
   html,body{margin:0;background:var(--navy);}
   .stage{position:relative;width:1400px;height:350px;max-width:100%;
     aspect-ratio:1400/350;background:var(--navy);overflow:hidden;}
@@ -44,123 +39,91 @@
 
   svg{position:absolute;inset:0;width:100%;height:100%;}
 
-  /* ——— the two states of the policy layer ——— */
-  .wall-open{animation:wallopen var(--loop) ease-in-out infinite;}
-  @keyframes wallopen{      /* written, not enforced */
-    0%,35%{opacity:.34;} 45%,92%{opacity:0;} 100%{opacity:.34;}
-  }
-  .wall-live{opacity:0;animation:walllive var(--loop) ease-in-out infinite;}
-  @keyframes walllive{      /* enforced where the request meets the data */
-    0%,36%{opacity:0;} 48%,92%{opacity:1;} 100%{opacity:0;}
-  }
-  /* callers nobody could see, surfacing once there is visibility */
-  .ghost{animation:ghost var(--loop) ease-in-out infinite;}
-  @keyframes ghost{
-    0%,35%{opacity:.2;} 48%,92%{opacity:1;} 100%{opacity:.2;}
-  }
-  /* the blocked lane past the layer: open until policy can be applied */
-  .lane-cut{animation:lanecut var(--loop) ease-in-out infinite;}
-  @keyframes lanecut{
-    0%,37%{opacity:1;} 48%,92%{opacity:0;} 100%{opacity:1;}
-  }
-
-  @keyframes a0l0{0%{transform:translateX(0);opacity:0} 4.167%{transform:translateX(0);opacity:0} 5.208%{transform:translateX(77px);opacity:1} 16.25%{transform:translateX(894px);opacity:1} 17.5%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .a0l0{animation:a0l0 var(--loop) linear infinite;}
-  @keyframes a0l1{0%{transform:translateX(0);opacity:0} 5.208%{transform:translateX(0);opacity:0} 6.25%{transform:translateX(77px);opacity:1} 17.292%{transform:translateX(894px);opacity:1} 18.542%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .a0l1{animation:a0l1 var(--loop) linear infinite;}
-  @keyframes a0l2{0%{transform:translateX(0);opacity:0} 6.25%{transform:translateX(0);opacity:0} 7.292%{transform:translateX(77px);opacity:1} 18.333%{transform:translateX(894px);opacity:1} 19.583%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .a0l2{animation:a0l2 var(--loop) linear infinite;}
-  @keyframes a0l3{0%{transform:translateX(0);opacity:0} 4.792%{transform:translateX(0);opacity:0} 5.833%{transform:translateX(77px);opacity:1} 16.875%{transform:translateX(894px);opacity:1} 18.125%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .a0l3{animation:a0l3 var(--loop) linear infinite;}
-  @keyframes a1l0{0%{transform:translateX(0);opacity:0} 20.417%{transform:translateX(0);opacity:0} 21.458%{transform:translateX(77px);opacity:1} 32.5%{transform:translateX(894px);opacity:1} 33.75%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .a1l0{animation:a1l0 var(--loop) linear infinite;}
-  @keyframes a1l1{0%{transform:translateX(0);opacity:0} 19.167%{transform:translateX(0);opacity:0} 20.208%{transform:translateX(77px);opacity:1} 31.25%{transform:translateX(894px);opacity:1} 32.5%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .a1l1{animation:a1l1 var(--loop) linear infinite;}
-  @keyframes a1l2{0%{transform:translateX(0);opacity:0} 20.0%{transform:translateX(0);opacity:0} 21.042%{transform:translateX(77px);opacity:1} 32.083%{transform:translateX(894px);opacity:1} 33.333%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .a1l2{animation:a1l2 var(--loop) linear infinite;}
-  @keyframes a1l3{0%{transform:translateX(0);opacity:0} 21.042%{transform:translateX(0);opacity:0} 22.083%{transform:translateX(77px);opacity:1} 33.125%{transform:translateX(894px);opacity:1} 34.375%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .a1l3{animation:a1l3 var(--loop) linear infinite;}
-  @keyframes b0{0%{transform:translateX(0);opacity:0} 50.0%{transform:translateX(0);opacity:0} 51.042%{transform:translateX(77px);opacity:1} 62.083%{transform:translateX(894px);opacity:1} 63.333%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .b0{animation:b0 var(--loop) linear infinite;}
-  @keyframes b1{0%{transform:translateX(0);opacity:0} 57.083%{transform:translateX(0);opacity:0} 58.125%{transform:translateX(77px);opacity:1} 69.167%{transform:translateX(894px);opacity:1} 70.417%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .b1{animation:b1 var(--loop) linear infinite;}
-  @keyframes b2{0%{transform:translateX(0);opacity:0} 64.167%{transform:translateX(0);opacity:0} 65.208%{transform:translateX(77px);opacity:1} 76.25%{transform:translateX(894px);opacity:1} 77.5%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
-  .b2{animation:b2 var(--loop) linear infinite;}
-  @keyframes b3{0%{transform:translateX(0);opacity:0} 71.25%{transform:translateX(0);opacity:0} 72.292%{transform:translateX(77px);opacity:1} 77.362%{transform:translateX(452px);opacity:1} 79.654%{transform:translateX(406px);opacity:1} 82.779%{transform:translateX(390px);opacity:0} 100%{transform:translateX(390px);opacity:0}}
-  .b3{animation:b3 var(--loop) linear infinite;}
-  @keyframes ck0{0%{opacity:0} 56.707%{opacity:0} 58.582%{opacity:1} 89.583%{opacity:1} 92.917%{opacity:0} 100%{opacity:0}}
-  .ck0{opacity:0;animation:ck0 var(--loop) ease-in-out infinite;}
-  @keyframes ck1{0%{opacity:0} 63.791%{opacity:0} 65.666%{opacity:1} 89.583%{opacity:1} 92.917%{opacity:0} 100%{opacity:0}}
-  .ck1{opacity:0;animation:ck1 var(--loop) ease-in-out infinite;}
-  @keyframes ck2{0%{opacity:0} 70.874%{opacity:0} 72.749%{opacity:1} 89.583%{opacity:1} 92.917%{opacity:0} 100%{opacity:0}}
-  .ck2{opacity:0;animation:ck2 var(--loop) ease-in-out infinite;}
+  /* ——— requests, checks and the one refusal ——— */
+  @keyframes r0{0%{transform:translateX(0);opacity:0} 5.0%{transform:translateX(0);opacity:0} 6.8%{transform:translateX(58px);opacity:1} 19.0%{transform:translateX(452px);opacity:1} 19.5%{transform:translateX(452px);opacity:0} 100%{transform:translateX(452px);opacity:0}}
+  .r0{animation:r0 var(--loop) linear infinite;}
+  @keyframes v0{0%{transform:translateX(452px);opacity:0} 19.0%{transform:translateX(452px);opacity:0} 19.4%{transform:translateX(465px);opacity:1} 35.0%{transform:translateX(955px);opacity:1} 36.0%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
+  .v0{animation:v0 var(--loop) linear infinite;}
+  @keyframes ck0{0%{opacity:0;transform:scale(.5)} 18.5%{opacity:0;transform:scale(.5)} 20.6%{opacity:1;transform:scale(1.15)} 22.0%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
+  .ck0{opacity:0;transform-origin:650px 72px;animation:ck0 var(--loop) ease-out infinite;}
+  @keyframes r1{0%{transform:translateX(0);opacity:0} 16.0%{transform:translateX(0);opacity:0} 17.8%{transform:translateX(58px);opacity:1} 30.0%{transform:translateX(452px);opacity:1} 32.2%{transform:translateX(392px);opacity:1} 34.5%{transform:translateX(414px);opacity:1} 39.0%{transform:translateX(414px);opacity:0} 100%{transform:translateX(414px);opacity:0}}
+  .r1{animation:r1 var(--loop) linear infinite;}
+  @keyframes r2{0%{transform:translateX(0);opacity:0} 27.0%{transform:translateX(0);opacity:0} 28.8%{transform:translateX(58px);opacity:1} 41.0%{transform:translateX(452px);opacity:1} 41.5%{transform:translateX(452px);opacity:0} 100%{transform:translateX(452px);opacity:0}}
+  .r2{animation:r2 var(--loop) linear infinite;}
+  @keyframes v2{0%{transform:translateX(452px);opacity:0} 41.0%{transform:translateX(452px);opacity:0} 41.4%{transform:translateX(465px);opacity:1} 57.0%{transform:translateX(955px);opacity:1} 58.0%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
+  .v2{animation:v2 var(--loop) linear infinite;}
+  @keyframes ck2{0%{opacity:0;transform:scale(.5)} 40.5%{opacity:0;transform:scale(.5)} 42.6%{opacity:1;transform:scale(1.15)} 44.0%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
+  .ck2{opacity:0;transform-origin:650px 212px;animation:ck2 var(--loop) ease-out infinite;}
+  @keyframes r3{0%{transform:translateX(0);opacity:0} 38.0%{transform:translateX(0);opacity:0} 39.8%{transform:translateX(58px);opacity:1} 52.0%{transform:translateX(452px);opacity:1} 52.5%{transform:translateX(452px);opacity:0} 100%{transform:translateX(452px);opacity:0}}
+  .r3{animation:r3 var(--loop) linear infinite;}
+  @keyframes v3{0%{transform:translateX(452px);opacity:0} 52.0%{transform:translateX(452px);opacity:0} 52.4%{transform:translateX(465px);opacity:1} 68.0%{transform:translateX(955px);opacity:1} 69.0%{transform:translateX(986px);opacity:0} 100%{transform:translateX(986px);opacity:0}}
+  .v3{animation:v3 var(--loop) linear infinite;}
+  @keyframes ck3{0%{opacity:0;transform:scale(.5)} 51.5%{opacity:0;transform:scale(.5)} 53.6%{opacity:1;transform:scale(1.15)} 55.0%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
+  .ck3{opacity:0;transform-origin:650px 282px;animation:ck3 var(--loop) ease-out infinite;}
+  @keyframes xb{0%{opacity:0;transform:scale(.5)} 42.0%{opacity:0;transform:scale(.5)} 44.7%{opacity:1;transform:scale(1.15)} 46.5%{opacity:1;transform:scale(1)} 80.0%{opacity:1;transform:scale(1)} 88.0%{opacity:0;transform:scale(1)} 100%{opacity:0;transform:scale(.5)}}
+  .xb{opacity:0;transform-origin:568px 142px;animation:xb var(--loop) ease-out infinite;}
 
   @media (prefers-reduced-motion:reduce){
-    .glow,.ghost,.wall-open,.wall-live,.lane-cut,
-    [class^="a0l"],[class^="a1l"],[class^="b"],[class^="ck"]{animation:none;}
-    .wall-open,[class^="a0l"],[class^="a1l"],[class^="b"],.lane-cut{opacity:0;}
-    .wall-live,.ghost,[class^="ck"]{opacity:1;}
-    .lane-cut.lane-cut{opacity:0;}
+    .glow,[class^="r"],[class^="v"],[class^="ck"],.xb{animation:none;}
+    [class^="r"],[class^="v"]{opacity:0;}
+    [class^="ck"],.xb{opacity:1;transform:none;}
   }
 </style></head>
 <body>
 <div class="stage">
   <div class="glow"></div>
   <svg viewBox="0 0 1400 350" fill="none" stroke-linecap="round" stroke-linejoin="round"
-       role="img" aria-label="A policy layer between AI agents and clinical data. Unenforced, every caller reaches the data unchecked and two are invisible. Enforced, every caller is visible, approved ones are checked through and one is stopped at the layer.">
+       role="img" aria-label="Four AI agents send requests to clinical data through a policy layer. Three are checked through to the data. The second is stopped at the layer, its lane past the layer does not exist, and it is marked with a cross.">
 
-    <!-- lanes before the layer: every caller reaches it -->
+    <!-- lanes up to the layer: every caller can reach it -->
     <g stroke="#3D6587" stroke-width="6">
       <path d="M154 72H606"/>
-      <path class="ghost" d="M154 142H606"/>
+      <path d="M154 142H606"/>
       <path d="M154 212H606"/>
-      <path class="ghost" d="M154 282H606"/>
+      <path d="M154 282H606"/>
     </g>
-    <!-- lanes past the layer. Ungoverned, all four run through to the data.
-         Once policy is enforced, the blocked lane dead-ends at the wall. -->
+    <!-- lanes past the layer. The blocked caller has none: policy is applied
+         where the request meets the data, so there is nothing to travel. -->
     <g stroke="#3D6587" stroke-width="6">
       <path d="M650 72H1140"/>
-      <path class="ghost" d="M650 142H1140"/>
       <path d="M650 212H1140"/>
-      <path class="ghost lane-cut" d="M650 282H1140"/>
+      <path d="M650 282H1140"/>
     </g>
 
+    <!-- the callers: APIs, MCP servers, AI agents -->
     <g stroke="#B4D8FF" stroke-width="5">
       <g><rect x="90" y="48" width="64" height="48" rx="13"/><circle cx="122" cy="72" r="9" stroke-width="4"/></g>
-      <g class="ghost"><rect x="90" y="118" width="64" height="48" rx="13"/><circle cx="122" cy="142" r="9" stroke-width="4"/></g>
+      <g><rect x="90" y="118" width="64" height="48" rx="13"/><circle cx="122" cy="142" r="9" stroke-width="4"/></g>
       <g><rect x="90" y="188" width="64" height="48" rx="13"/><circle cx="122" cy="212" r="9" stroke-width="4"/></g>
-      <g class="ghost"><rect x="90" y="258" width="64" height="48" rx="13"/><circle cx="122" cy="282" r="9" stroke-width="4"/></g>
+      <g><rect x="90" y="258" width="64" height="48" rx="13"/><circle cx="122" cy="282" r="9" stroke-width="4"/></g>
     </g>
 
-    <!-- ungoverned traffic: unverified, light blue, nothing checks it -->
+    <!-- requests on their way to the layer: unverified, light blue -->
     <g fill="#B4D8FF">
-      <circle class="a0l0" cx="154" cy="72" r="8" opacity="0"/>
-      <circle class="a0l1" cx="154" cy="142" r="8" opacity="0"/>
-      <circle class="a0l2" cx="154" cy="212" r="8" opacity="0"/>
-      <circle class="a0l3" cx="154" cy="282" r="8" opacity="0"/>
-      <circle class="a1l0" cx="154" cy="72" r="8" opacity="0"/>
-      <circle class="a1l1" cx="154" cy="142" r="8" opacity="0"/>
-      <circle class="a1l2" cx="154" cy="212" r="8" opacity="0"/>
-      <circle class="a1l3" cx="154" cy="282" r="8" opacity="0"/>
+      <circle class="r0" cx="154" cy="72" r="8"/>
+      <circle class="r1" cx="154" cy="142" r="8"/>
+      <circle class="r2" cx="154" cy="212" r="8"/>
+      <circle class="r3" cx="154" cy="282" r="8"/>
     </g>
-    <!-- governed traffic: verified teal where it clears, light blue where it is stopped -->
-      <circle class="b0" cx="154" cy="72" r="8" fill="#23C5BF"/>
-      <circle class="b1" cx="154" cy="142" r="8" fill="#23C5BF"/>
-      <circle class="b2" cx="154" cy="212" r="8" fill="#23C5BF"/>
-      <circle class="b3" cx="154" cy="282" r="8" fill="#B4D8FF"/>
+    <!-- past the layer: verified, teal -->
+    <g fill="#23C5BF">
+      <circle class="v0" cx="154" cy="72" r="8"/>
+      <circle class="v2" cx="154" cy="212" r="8"/>
+      <circle class="v3" cx="154" cy="282" r="8"/>
+    </g>
 
-    <!-- the policy layer: written but unenforced, then live -->
-    <g class="wall-open" stroke="#B4D8FF" stroke-width="5" stroke-dasharray="14 13">
-      <rect x="606" y="26" width="44" height="298" rx="22"/>
-    </g>
-    <g class="wall-live" stroke="#B4D8FF" stroke-width="5">
+    <!-- the policy layer, enforced -->
+    <g stroke="#B4D8FF" stroke-width="5">
       <rect x="606" y="26" width="44" height="298" rx="22"/>
     </g>
 
-    <!-- approved: a teal check on the far side of the layer -->
+    <!-- allowed: a teal check on the far side of the layer -->
     <g class="ck0"><circle cx="650" cy="72" r="15" fill="#23C5BF"/><path d="M642.5 72l5.4 5.4 9.6-10.5" stroke="#0B2C47" stroke-width="3.8"/></g>
-    <g class="ck1"><circle cx="650" cy="142" r="15" fill="#23C5BF"/><path d="M642.5 142l5.4 5.4 9.6-10.5" stroke="#0B2C47" stroke-width="3.8"/></g>
     <g class="ck2"><circle cx="650" cy="212" r="15" fill="#23C5BF"/><path d="M642.5 212l5.4 5.4 9.6-10.5" stroke="#0B2C47" stroke-width="3.8"/></g>
+    <g class="ck3"><circle cx="650" cy="282" r="15" fill="#23C5BF"/><path d="M642.5 282l5.4 5.4 9.6-10.5" stroke="#0B2C47" stroke-width="3.8"/></g>
+
+    <!-- stopped: the refusal lands where the request came to rest, short of the layer -->
+    <g class="xb"><circle cx="568" cy="142" r="15" fill="#B4D8FF"/><path d="M562 136l12 12M574 136l-12 12" stroke="#0B2C47" stroke-width="3.8"/></g>
 
     <!-- the clinical and administrative data -->
     <g stroke="#B4D8FF" stroke-width="5">

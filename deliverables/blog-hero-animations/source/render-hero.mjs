@@ -5,19 +5,19 @@
 // frame 0 and frame LOOP*FPS are the same image and the video loops seamlessly.
 import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
 import { mkdirSync } from 'node:fs';
-const LOOP = 24, FPS = 30, W = 1400, H = 350;
+const LOOP = 10, FPS = 30, W = 1400, H = 350;
 const file = process.argv[2], outdir = process.argv[3];
 if (!file || !outdir) { console.error('usage: node render-hero.mjs ../rhapsody-blog-hero-ai-governance.html <outdir>'); process.exit(1); }
 const dir = process.cwd(); const base = file.replace(/\.html$/, '');
 mkdirSync(outdir, { recursive: true });
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
 
-// poster at 2x: t=19s, the governed state — three lanes checked through to
-// the data, and the fourth dead-ended at the layer with its request stopped
+// poster at 2x: t=5.9s, the fullest frame — three checks up, the refusal up,
+// and one verified request still in flight to the data
 const hp = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
 await hp.goto('file://' + dir + '/' + file); await hp.waitForTimeout(300);
 await hp.evaluate(() => document.getAnimations().forEach(a => a.pause()));
-await hp.evaluate(ms => document.getAnimations().forEach(a => { a.currentTime = ms; }), 19000);
+await hp.evaluate(ms => document.getAnimations().forEach(a => { a.currentTime = ms; }), 5900);
 await hp.waitForTimeout(80);
 await hp.screenshot({ path: `${dir}/${base}-poster.png` });
 await hp.close();
